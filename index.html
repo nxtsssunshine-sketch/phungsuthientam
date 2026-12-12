@@ -110,6 +110,9 @@ nav .scroll a.cur{background:#ffffff26;font-weight:700}
 .tripc{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:22px}
 .tripc .when{font-weight:800;color:var(--saf)}
 .tripc ul{padding-left:20px;margin:8px 0 0;color:var(--mute)}
+.detail{border-top:1px solid var(--line)}.detail:nth-of-type(even){background:var(--saf2)}
+.dfacts{grid-template-columns:repeat(auto-fit,minmax(200px,1fr));max-width:none}
+.pending{background:var(--card);border:1px dashed var(--saf);border-radius:16px;padding:22px;margin-top:8px}
 .upc{grid-template-columns:repeat(auto-fit,minmax(min(100%,340px),1fr))}
 .upc .tripc{display:grid;grid-template-columns:110px minmax(0,1fr);padding:0;overflow:hidden;transition:transform .2s,box-shadow .2s}
 .upc .tripc:hover{transform:translateY(-3px);box-shadow:0 14px 30px #5b341522}
@@ -291,6 +294,22 @@ footer .flogo{display:flex;gap:14px;align-items:center}footer .flogo img{width:5
   </div>
 </div></section>
 
+<section class="band detail" id="hung-phuc"><div class="in">
+  <div class="kicker">Khóa Tu Sinh Viên · Chùa Hưng Phúc</div>
+  <h2>Khóa tu đón năm mới tại Chùa Hưng Phúc</h2>
+  <p class="lede">Hai ngày tu học cuối năm tại Bắc Ninh, gần Hà Nội: thiền, tụng kinh, nghe pháp và cùng nhau bước sang năm mới trong an yên.</p>
+  <div class="facts dfacts"><div><small>Thời gian</small><strong>31/12/2026 – 01/01/2027</strong></div><div><small>Địa điểm</small><strong>Chùa Hưng Phúc, Bắc Ninh</strong></div><div><small>Thời lượng</small><strong>2 ngày</strong></div><div><small>Chi phí</small><strong>Đang cập nhật</strong></div></div>
+  <div class="pending"><h3>Lịch trình, chi phí và nội quy</h3><p>Ban tổ chức đang hoàn thiện thông tin chi tiết và sẽ cập nhật tại đây. Bạn có thể nhắn tin trang Facebook hoặc gọi 098 346 68 46 để giữ chỗ trước.</p>
+  <div class="row"><a class="btn" href="https://www.facebook.com/profile.php?id=61566966000839" target="_blank" rel="noopener">Nhắn tin giữ chỗ</a><a class="btn alt" href="tel:0983466846">Gọi 098 346 68 46</a></div></div>
+</div></section>
+<section class="band detail" id="yen-tu"><div class="in">
+  <div class="kicker">Khóa Tu Sinh Viên · Yên Tử</div>
+  <h2>Khóa tu Yên Tử – Suối Nguồn Tuệ Giác</h2>
+  <p class="lede">Về đất tổ Trúc Lâm trên núi Yên Tử, hai ngày tu học giữa núi rừng để nuôi dưỡng tuệ giác và sự bình an trong tâm.</p>
+  <div class="facts dfacts"><div><small>Thời gian</small><strong>14/02 – 15/02/2027</strong></div><div><small>Địa điểm</small><strong>Yên Tử – Quảng Ninh</strong></div><div><small>Thời lượng</small><strong>2 ngày</strong></div><div><small>Chi phí</small><strong>Đang cập nhật</strong></div></div>
+  <div class="pending"><h3>Lịch trình, chi phí và nội quy</h3><p>Ban tổ chức đang hoàn thiện thông tin chi tiết và sẽ cập nhật tại đây. Bạn có thể nhắn tin trang Facebook hoặc gọi 098 346 68 46 để giữ chỗ trước.</p>
+  <div class="row"><a class="btn" href="https://www.facebook.com/profile.php?id=61566966000839" target="_blank" rel="noopener">Nhắn tin giữ chỗ</a><a class="btn alt" href="tel:0983466846">Gọi 098 346 68 46</a></div></div>
+</div></section>
 </main>
 
 <main data-v="hanh-huong" id="hanh-huong">
@@ -391,7 +410,7 @@ const ps=[["Công quả tại chùa","Cuối tuần",["Dọn dẹp chánh điệ
 const card=([t,w,l])=>`<div class="tripc"><h3>${t}</h3><div class="when">${w}</div><ul>${l.map(x=>`<li>${x}</li>`).join('')}</ul></div>`;
 $('hhTrips').innerHTML=hh.map(card).join('');$('psJobs').innerHTML=ps.map(card).join('');
 $('hhRules').innerHTML=hhR.map(r=>`<li>${r}</li>`).join('');
-const upc=[["Thiền viện Trúc Lâm Đại Giác","Sapa – Lào Cai","31/12/2026 – 03/01/2027 · Khóa tu năm mới, 4 ngày 3 đêm","#sapa","Xem chi tiết","31/12","2026"],["Chùa Hưng Phúc","Bắc Ninh","31/12/2026 – 01/01/2027 · Khóa tu đón năm mới, 2 ngày. Chi phí và lịch trình đang cập nhật","https://www.facebook.com/profile.php?id=61566966000839","Hỏi thông tin trên Facebook","31/12","2026"],["Khóa tu Yên Tử – Suối Nguồn Tuệ Giác","Yên Tử – Quảng Ninh","14/02 – 15/02/2027 · 2 ngày. Chi phí và lịch trình đang cập nhật","https://www.facebook.com/profile.php?id=61566966000839","Hỏi thông tin trên Facebook","14/02","2027"]];
+const upc=[["Thiền viện Trúc Lâm Đại Giác","Sapa – Lào Cai","31/12/2026 – 03/01/2027 · Khóa tu năm mới, 4 ngày 3 đêm","#sapa","Xem chi tiết","31/12","2026"],["Chùa Hưng Phúc","Bắc Ninh","31/12/2026 – 01/01/2027 · Khóa tu đón năm mới, 2 ngày. Chi phí và lịch trình đang cập nhật","#hung-phuc","Xem chi tiết","31/12","2026"],["Khóa tu Yên Tử – Suối Nguồn Tuệ Giác","Yên Tử – Quảng Ninh","14/02 – 15/02/2027 · 2 ngày. Chi phí và lịch trình đang cập nhật","#yen-tu","Xem chi tiết","14/02","2027"]];
 document.querySelectorAll('.upc').forEach(el=>el.innerHTML=upc.map(([t,w,d,h,b,d1,d2])=>`<div class="tripc"><div class="dateb"><b>${d1}</b><small>${d2}</small></div><div class="body"><h3>${t}</h3><div class="when">${w}</div><div class="note">${d}</div><a class="btn" href="${h}"${h[0]==='#'?'':' target="_blank" rel="noopener"'}>${b}</a></div></div>`).join(''));
 const views=[...document.querySelectorAll('main[data-v]')];
 function route(){const h=decodeURIComponent(location.hash.slice(1));let v=views.find(x=>x.id===h);let target=null;
