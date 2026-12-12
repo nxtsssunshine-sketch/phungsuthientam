@@ -110,7 +110,7 @@ nav .scroll a.cur{background:#ffffff26;font-weight:700}
 .tripc{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:22px}
 .tripc .when{font-weight:800;color:var(--saf)}
 .tripc ul{padding-left:20px;margin:8px 0 0;color:var(--mute)}
-.upc{grid-template-columns:repeat(auto-fit,minmax(min(100%,420px),1fr))}
+.upc{grid-template-columns:repeat(auto-fit,minmax(min(100%,340px),1fr))}
 .upc .tripc{display:grid;grid-template-columns:110px minmax(0,1fr);padding:0;overflow:hidden;transition:transform .2s,box-shadow .2s}
 .upc .tripc:hover{transform:translateY(-3px);box-shadow:0 14px 30px #5b341522}
 .dateb{background:var(--brown);color:#f7e6b5;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:16px 8px}
@@ -391,7 +391,7 @@ const ps=[["Công quả tại chùa","Cuối tuần",["Dọn dẹp chánh điệ
 const card=([t,w,l])=>`<div class="tripc"><h3>${t}</h3><div class="when">${w}</div><ul>${l.map(x=>`<li>${x}</li>`).join('')}</ul></div>`;
 $('hhTrips').innerHTML=hh.map(card).join('');$('psJobs').innerHTML=ps.map(card).join('');
 $('hhRules').innerHTML=hhR.map(r=>`<li>${r}</li>`).join('');
-const upc=[["Thiền viện Trúc Lâm Đại Giác","Sapa – Lào Cai","31/12/2026 – 03/01/2027 · Khóa tu năm mới, 4 ngày 3 đêm","#sapa","Xem chi tiết","31/12","2026"],["Chùa Hưng Phúc","Bắc Ninh","31/12/2026 – 01/01/2027 · Khóa tu đón năm mới, 2 ngày. Chi phí và lịch trình sẽ thông báo trên Facebook","https://www.facebook.com/profile.php?id=61566966000839","Hỏi thông tin trên Facebook","31/12","2026"]];
+const upc=[["Thiền viện Trúc Lâm Đại Giác","Sapa – Lào Cai","31/12/2026 – 03/01/2027 · Khóa tu năm mới, 4 ngày 3 đêm","#sapa","Xem chi tiết","31/12","2026"],["Chùa Hưng Phúc","Bắc Ninh","31/12/2026 – 01/01/2027 · Khóa tu đón năm mới, 2 ngày. Chi phí và lịch trình sẽ thông báo trên Facebook","https://www.facebook.com/profile.php?id=61566966000839","Hỏi thông tin trên Facebook","31/12","2026"],["Khóa tu Yên Tử – Suối Nguồn Tuệ Giác","Yên Tử – Quảng Ninh","14/02 – 15/02/2027 · 2 ngày. Chi phí và lịch trình sẽ thông báo trên Facebook","https://www.facebook.com/profile.php?id=61566966000839","Hỏi thông tin trên Facebook","14/02","2027"]];
 document.querySelectorAll('.upc').forEach(el=>el.innerHTML=upc.map(([t,w,d,h,b,d1,d2])=>`<div class="tripc"><div class="dateb"><b>${d1}</b><small>${d2}</small></div><div class="body"><h3>${t}</h3><div class="when">${w}</div><div class="note">${d}</div><a class="btn" href="${h}"${h[0]==='#'?'':' target="_blank" rel="noopener"'}>${b}</a></div></div>`).join(''));
 const views=[...document.querySelectorAll('main[data-v]')];
 function route(){const h=decodeURIComponent(location.hash.slice(1));let v=views.find(x=>x.id===h);let target=null;
