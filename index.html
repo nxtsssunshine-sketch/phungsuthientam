@@ -22,6 +22,7 @@
 --bg:light-dark(#fffbef,#1a120a);--ink:light-dark(#2b1a10,#f6eadb);--mute:light-dark(#6e5544,#c9b29c);
 --saf:light-dark(#e0a21a,#e8b43a);--saf2:light-dark(#f7e6b5,#2e2010);--brown:light-dark(#5b3415,#2a1a0c);
 --lotus:light-dark(#9a5b12,#f0c060);--card:light-dark(#fff,#24170e);--line:light-dark(#ead7a8,#4a3820)}
+@supports not (color:light-dark(#000,#fff)){:root{color-scheme:light;--bg:#fffbef;--ink:#2b1a10;--mute:#6e5544;--saf:#e0a21a;--saf2:#f7e6b5;--brown:#5b3415;--lotus:#9a5b12;--card:#fff;--line:#ead7a8}}
 :root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
 *{box-sizing:border-box;min-width:0}
 html{scroll-padding-top:72px;scroll-behavior:smooth}
@@ -153,7 +154,7 @@ footer .flogo{display:flex;gap:14px;align-items:center}footer .flogo img{width:5
 .tabbar{display:none}
 @media(max-width:700px){
 nav .scroll{display:none}nav .brand span{display:inline!important;font-size:16px}
-.tabbar{display:grid;grid-template-columns:repeat(4,1fr);position:fixed;left:0;right:0;bottom:0;z-index:9;background:var(--brown);padding:6px 4px calc(6px + env(safe-area-inset-bottom,0px));box-shadow:0 -4px 16px #0003}
+.tabbar{display:grid;grid-template-columns:repeat(4,1fr);position:fixed;left:0;right:0;bottom:0;top:auto;height:auto;z-index:9;background:var(--brown);padding:6px 4px calc(6px + env(safe-area-inset-bottom,0px));box-shadow:0 -4px 16px #0003}
 .tabbar a{display:flex;flex-direction:column;align-items:center;gap:2px;color:#e8cfb3;text-decoration:none;font-size:12.5px;min-height:48px;justify-content:center;border-radius:10px}
 .tabbar svg{width:22px;height:22px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linejoin:round}
 .tabbar a.cur{color:#2b1a10;background:#e0a21a;font-weight:700}
