@@ -119,10 +119,12 @@ nav .scroll a.cur{background:#ffffff26;font-weight:700}
 .theme{font-weight:700;color:var(--lotus);margin:-4px 0 12px}
 .pending{background:var(--card);border:1px dashed var(--saf);border-radius:16px;padding:22px;margin-top:8px}
 .upc{grid-template-columns:repeat(auto-fit,minmax(min(100%,340px),1fr))}
-.upc .tripc{display:grid;grid-template-columns:110px minmax(0,1fr);padding:0;overflow:hidden;transition:transform .2s,box-shadow .2s}
+.upc .tripc{display:flex;flex-direction:column;padding:0;overflow:hidden;transition:transform .2s,box-shadow .2s}
 .upc .tripc:hover{transform:translateY(-3px);box-shadow:0 14px 30px #5b341522}
-.dateb{background:var(--brown);color:#f7e6b5;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:16px 8px}
-.dateb b{font-size:30px;line-height:1;color:#e8b43a}.dateb small{font-size:14px;margin-top:6px}
+.dateb{background:var(--brown);color:#f7e6b5;display:flex;align-items:baseline;gap:10px;padding:12px 22px}
+.dateb b{font-size:24px;line-height:1;color:#e8b43a}.dateb small{font-size:15px}
+.upc .body h3{white-space:nowrap;overflow:hidden;text-overflow:ellipsis;font-size:clamp(16px,1.5vw,19px);margin-bottom:2px}
+.upc .body{flex:1}
 .upc .body{padding:20px 22px;display:flex;flex-direction:column;gap:4px}
 .upc .body .btn{margin-top:12px;align-self:flex-start;min-height:44px;padding:0 18px;font-size:15px}
 .card{transition:transform .2s,box-shadow .2s}.card:hover{transform:translateY(-4px);box-shadow:0 16px 34px #00000026}
@@ -161,7 +163,7 @@ footer .flogo{display:flex;gap:14px;align-items:center}footer .flogo img{width:5
     <div class="kicker">Tu học, hành hương và phụng sự</div>
     <h1>Phụng Sự Viện Thiện Tâm</h1>
     <p class="lede">Nơi các bạn trẻ cùng nhau tu học, hành hương về các chốn tổ và góp sức phụng sự các ngôi chùa. Chọn hoạt động bạn quan tâm để xem thông tin và đăng ký.</p>
-    <div class="row"><a class="btn" href="#khoa-tu">Lịch khóa tu sắp tới</a><a class="btn alt" href="#hanh-huong">Lịch hành hương</a></div>
+    <div class="row"><a class="btn" href="#khoa-tu">Lịch khóa tu sắp tới</a><a class="btn alt" href="#hanh-huong">Lịch hành hương</a><a class="btn alt" href="#phung-su">Lịch phụng sự</a></div>
   </div></div>
 </header>
 <section class="band" style="padding-bottom:0"><div class="in">
@@ -423,8 +425,8 @@ const ps=[["Công quả tại chùa","Cuối tuần",["Dọn dẹp chánh điệ
 const card=([t,w,l])=>`<div class="tripc"><h3>${t}</h3><div class="when">${w}</div><ul>${l.map(x=>`<li>${x}</li>`).join('')}</ul></div>`;
 $('hhTrips').innerHTML=hh.map(card).join('');$('psJobs').innerHTML=ps.map(card).join('');
 $('hhRules').innerHTML=hhR.map(r=>`<li>${r}</li>`).join('');
-const upc=[["Thiền viện Trúc Lâm Đại Giác","Sapa – Lào Cai","31/12/2026 – 03/01/2027 · Khóa tu năm mới, 4 ngày 3 đêm","#sapa","Xem chi tiết","31/12","2026"],["Chùa Hưng Phúc","Bắc Ninh","31/12/2026 – 01/01/2027 · Khóa tu đón năm mới, 2 ngày. Chi phí và lịch trình đang cập nhật","#hung-phuc","Xem chi tiết","31/12","2026"],["Khóa tu Yên Tử – Suối Nguồn Tuệ Giác","Yên Tử – Quảng Ninh","14/02 – 15/02/2027 · 2 ngày. Chi phí và lịch trình đang cập nhật","#yen-tu","Xem chi tiết","14/02","2027"]];
-document.querySelectorAll('.upc').forEach(el=>el.innerHTML=upc.map(([t,w,d,h,b,d1,d2])=>`<div class="tripc"><div class="dateb"><b>${d1}</b><small>${d2}</small></div><div class="body"><h3>${t}</h3><div class="when">${w}</div><div class="note">${d}</div><a class="btn" href="${h}"${h[0]==='#'?'':' target="_blank" rel="noopener"'}>${b}</a></div></div>`).join(''));
+const upc=[["Thiền viện Trúc Lâm Đại Giác","Sapa – Lào Cai","31/12/2026 – 03/01/2027 · Khóa tu năm mới, 4 ngày 3 đêm","#sapa","Xem chi tiết","31/12 – 03/01","2026 – 2027"],["Chùa Hưng Phúc","Bắc Ninh","31/12/2026 – 01/01/2027 · Khóa tu đón năm mới, 2 ngày. Chi phí và lịch trình đang cập nhật","#hung-phuc","Xem chi tiết","31/12 – 01/01","2026 – 2027"],["Khóa tu Yên Tử – Suối Nguồn Tuệ Giác","Yên Tử – Quảng Ninh","14/02 – 15/02/2027 · 2 ngày. Chi phí và lịch trình đang cập nhật","#yen-tu","Xem chi tiết","14 – 15/02","2027"]];
+document.querySelectorAll('.upc').forEach(el=>el.innerHTML=upc.map(([t,w,d,h,b,d1,d2])=>`<div class="tripc"><div class="dateb"><b>${d1}</b><small>${d2}</small></div><div class="body"><h3 title="${t}">${t}</h3><div class="when">${w}</div><div class="note">${d}</div><a class="btn" href="${h}"${h[0]==='#'?'':' target="_blank" rel="noopener"'}>${b}</a></div></div>`).join(''));
 const views=[...document.querySelectorAll('main[data-v]')];
 function route(){const h=decodeURIComponent(location.hash.slice(1));let v=views.find(x=>x.id===h);let target=null;
  if(!v&&h){target=document.getElementById(h);v=target?.closest('main[data-v]')}
