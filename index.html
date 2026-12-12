@@ -23,6 +23,7 @@
 --saf:light-dark(#e0a21a,#e8b43a);--saf2:light-dark(#f7e6b5,#2e2010);--brown:light-dark(#5b3415,#2a1a0c);
 --lotus:light-dark(#9a5b12,#f0c060);--card:light-dark(#fff,#24170e);--line:light-dark(#ead7a8,#4a3820)}
 @supports not (color:light-dark(#000,#fff)){:root{color-scheme:light;--bg:#fffbef;--ink:#2b1a10;--mute:#6e5544;--saf:#e0a21a;--saf2:#f7e6b5;--brown:#5b3415;--lotus:#9a5b12;--card:#fff;--line:#ead7a8}}
+h1,h2,h3{text-wrap:balance}p,li,dd,.when,.kicker{text-wrap:pretty}
 :root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
 *{box-sizing:border-box;min-width:0}
 html{scroll-padding-top:72px;scroll-behavior:smooth}
@@ -180,11 +181,11 @@ body{padding-bottom:72px}
 <nav><div class="in">
   <a class="brand" href="#trang-chu">
     <img src="logo.jpg" alt="" width="38" height="38">
-    <span>Phụng Sự Viện Thiện Tâm</span>
+    <span>Phụng Sự Viện Thiện Tâm</span>
   </a>
   <div class="scroll">
     <a href="#trang-chu" data-nav="trang-chu">Trang chủ</a>
-    <a href="#khoa-tu" data-nav="khoa-tu">Khóa Tu Sinh Viên</a>
+    <a href="#khoa-tu" data-nav="khoa-tu">Khóa Tu Sinh Viên</a>
     <a href="#hanh-huong" data-nav="hanh-huong">Hành Hương Các Chùa</a>
     <a href="#phung-su" data-nav="phung-su">Phụng Sự Các Chùa</a>
   </div>
@@ -196,19 +197,19 @@ body{padding-bottom:72px}
   <div class="covertxt"><div class="in">
     <img class="biglogo" src="logo.jpg" alt="Logo Phụng Sự Thiện Tâm" width="120" height="120">
     <div class="kicker">Tu học, hành hương và phụng sự</div>
-    <h1>Phụng Sự Viện Thiện Tâm</h1>
+    <h1>Phụng Sự Viện Thiện Tâm</h1>
     <p class="lede">Nơi các bạn trẻ cùng nhau tu học, hành hương về các chốn tổ và góp sức phụng sự các ngôi chùa. Chọn hoạt động bạn quan tâm để xem thông tin và đăng ký.</p>
-    <div class="row"><a class="btn" href="#khoa-tu">Lịch khóa tu sắp tới</a><a class="btn alt" href="#hanh-huong">Lịch hành hương</a><a class="btn alt" href="#phung-su">Lịch phụng sự</a></div>
+    <div class="row"><a class="btn" href="#khoa-tu">Lịch khóa tu sắp tới</a><a class="btn alt" href="#hanh-huong">Lịch hành hương</a><a class="btn alt" href="#phung-su">Lịch phụng sự</a></div>
   </div></div>
 </header>
 <section class="band" style="padding-bottom:0"><div class="in">
-  <h2>Lịch khóa tu sắp tới</h2>
-  <div class="trips upc"><div class="tripc"><div class="dateb"><b>31/12 – 03/01</b><small>2026 – 2027</small></div><div class="body"><h3 title="Thiền viện Trúc Lâm Đại Giác">Thiền viện Trúc Lâm Đại Giác</h3><div class="when">Sapa – Lào Cai</div><div class="note">31/12/2026 – 03/01/2027 · Khóa tu năm mới, 4 ngày 3 đêm</div><a class="btn" href="#sapa">Xem chi tiết</a></div></div><div class="tripc"><div class="dateb"><b>31/12 – 01/01</b><small>2026 – 2027</small></div><div class="body"><h3 title="Chùa Hưng Phúc">Chùa Hưng Phúc</h3><div class="when">Bắc Ninh</div><div class="note">31/12/2026 – 01/01/2027 · Khóa tu đón năm mới, 2 ngày 1 đêm · Chi phí xe 150.000đ</div><a class="btn" href="#hung-phuc">Xem chi tiết</a></div></div><div class="tripc"><div class="dateb"><b>14 – 15/02</b><small>2027</small></div><div class="body"><h3 title="Suối Nguồn Tuệ Giác">Suối Nguồn Tuệ Giác</h3><div class="when">Yên Tử – Quảng Ninh</div><div class="note">14/02 – 15/02/2027 · 2 ngày. Chi phí và lịch trình đang cập nhật</div><a class="btn" href="#yen-tu">Xem chi tiết</a></div></div></div>
+  <h2>Lịch khóa tu sắp tới</h2>
+  <div class="trips upc"><div class="tripc"><div class="dateb"><b>31/12 – 03/01</b><small>2026 – 2027</small></div><div class="body"><h3 title="Thiền viện Trúc Lâm Đại Giác">Thiền viện Trúc Lâm Đại Giác</h3><div class="when">Sapa – Lào Cai</div><div class="note">31/12/2026 – 03/01/2027 · Khóa tu năm mới, 4 ngày 3 đêm</div><a class="btn" href="#sapa">Xem chi tiết</a></div></div><div class="tripc"><div class="dateb"><b>31/12 – 01/01</b><small>2026 – 2027</small></div><div class="body"><h3 title="Chùa Hưng Phúc">Chùa Hưng Phúc</h3><div class="when">Bắc Ninh</div><div class="note">31/12/2026 – 01/01/2027 · Khóa tu đón năm mới, 2 ngày 1 đêm · Chi phí xe 150.000đ</div><a class="btn" href="#hung-phuc">Xem chi tiết</a></div></div><div class="tripc"><div class="dateb"><b>14 – 15/02</b><small>2027</small></div><div class="body"><h3 title="Suối Nguồn Tuệ Giác">Suối Nguồn Tuệ Giác</h3><div class="when">Yên Tử – Quảng Ninh</div><div class="note">14/02 – 15/02/2027 · 2 ngày. Chi phí và lịch trình đang cập nhật</div><a class="btn" href="#yen-tu">Xem chi tiết</a></div></div></div>
 </div></section>
 <section class="band acts-band"><div class="in">
   <h2>Các hoạt động</h2>
   <div class="cards">
-    <a class="card" href="#khoa-tu"><svg viewBox="0 0 64 64" aria-hidden="true"><circle cx="32" cy="32" r="31" fill="var(--saf2)"/><path d="M32 48 Q20 36 32 14 Q44 36 32 48Z" fill="#e0a21a"/><path d="M32 48 Q14 42 14 26 Q26 34 32 48Z M32 48 Q50 42 50 26 Q38 34 32 48Z" fill="#b97a10"/></svg><h3>Khóa Tu Sinh Viên</h3><p>Những ngày sống chậm: thiền, tụng kinh, nghe pháp và kết nối bạn đồng tu. Sắp tới là các khóa tu đón năm mới 2027 tại Sapa và Chùa Hưng Phúc (Bắc Ninh), cùng khóa tu Yên Tử tháng 2.</p><span>Xem khóa tu</span></a>
+    <a class="card" href="#khoa-tu"><svg viewBox="0 0 64 64" aria-hidden="true"><circle cx="32" cy="32" r="31" fill="var(--saf2)"/><path d="M32 48 Q20 36 32 14 Q44 36 32 48Z" fill="#e0a21a"/><path d="M32 48 Q14 42 14 26 Q26 34 32 48Z M32 48 Q50 42 50 26 Q38 34 32 48Z" fill="#b97a10"/></svg><h3>Khóa Tu Sinh Viên</h3><p>Những ngày sống chậm: thiền, tụng kinh, nghe pháp và kết nối bạn đồng tu. Sắp tới là các khóa tu đón năm mới 2027 tại Sapa và Chùa Hưng Phúc (Bắc Ninh), cùng khóa tu Yên Tử tháng 2.</p><span>Xem khóa tu</span></a>
     <a class="card" href="#hanh-huong"><svg viewBox="0 0 64 64" aria-hidden="true"><circle cx="32" cy="32" r="31" fill="var(--saf2)"/><rect x="20" y="30" width="24" height="18" fill="#f3dcbc"/><path d="M28 48v-9a4 4 0 0 1 8 0v9z" fill="#5a2a17"/><path d="M10 32 Q32 20 54 32 L46 26 Q32 18 18 26Z" fill="#8a3a1c"/><rect x="24" y="18" width="16" height="9" fill="#f3dcbc"/><path d="M18 20 Q32 12 46 20 L40 16 Q32 10 24 16Z" fill="#8a3a1c"/><rect x="16" y="48" width="32" height="4" fill="#5a2a17"/></svg><h3>Hành Hương Các Chùa</h3><p>Những chuyến đi chiêm bái các ngôi chùa, lễ Phật và tìm hiểu lịch sử chốn tổ cùng đoàn.</p><span>Xem lịch hành hương</span></a>
     <a class="card" href="#phung-su"><svg viewBox="0 0 64 64" aria-hidden="true"><circle cx="32" cy="32" r="31" fill="var(--saf2)"/><path d="M31 50 L31 22 Q31 14 27 16 L18 36 Q16 42 20 46Z" fill="#e8901c"/><path d="M33 50 L33 22 Q33 14 37 16 L46 36 Q48 42 44 46Z" fill="#c9740f"/><circle cx="32" cy="10" r="3" fill="#e0a21a"/></svg><h3>Phụng Sự Các Chùa</h3><p>Góp sức công quả tại các chùa: dọn dẹp, nấu cơm chay, hỗ trợ khóa lễ và các chương trình thiện nguyện.</p><span>Tham gia phụng sự</span></a>
   </div>
@@ -217,23 +218,23 @@ body{padding-bottom:72px}
 
 <main data-v="khoa-tu" id="khoa-tu">
 <section class="band hero" style="padding-bottom:clamp(20px,3vw,36px)"><div class="in" style="display:block;padding:0">
-  <div class="kicker">Khóa Tu Sinh Viên</div>
-  <h1>Các khóa tu sắp tới</h1>
-  <p class="lede">Chọn một khóa tu để xem lịch trình, chi phí và đăng ký.</p>
+  <div class="kicker">Khóa Tu Sinh Viên</div>
+  <h1>Các khóa tu sắp tới</h1>
+  <p class="lede">Chọn một khóa tu để xem lịch trình, chi phí và đăng ký.</p>
 </div></section>
 <section class="band"><div class="in">
-  <div class="trips upc"><div class="tripc"><div class="dateb"><b>31/12 – 03/01</b><small>2026 – 2027</small></div><div class="body"><h3 title="Thiền viện Trúc Lâm Đại Giác">Thiền viện Trúc Lâm Đại Giác</h3><div class="when">Sapa – Lào Cai</div><div class="note">31/12/2026 – 03/01/2027 · Khóa tu năm mới, 4 ngày 3 đêm</div><a class="btn" href="#sapa">Xem chi tiết</a></div></div><div class="tripc"><div class="dateb"><b>31/12 – 01/01</b><small>2026 – 2027</small></div><div class="body"><h3 title="Chùa Hưng Phúc">Chùa Hưng Phúc</h3><div class="when">Bắc Ninh</div><div class="note">31/12/2026 – 01/01/2027 · Khóa tu đón năm mới, 2 ngày 1 đêm · Chi phí xe 150.000đ</div><a class="btn" href="#hung-phuc">Xem chi tiết</a></div></div><div class="tripc"><div class="dateb"><b>14 – 15/02</b><small>2027</small></div><div class="body"><h3 title="Suối Nguồn Tuệ Giác">Suối Nguồn Tuệ Giác</h3><div class="when">Yên Tử – Quảng Ninh</div><div class="note">14/02 – 15/02/2027 · 2 ngày. Chi phí và lịch trình đang cập nhật</div><a class="btn" href="#yen-tu">Xem chi tiết</a></div></div></div>
+  <div class="trips upc"><div class="tripc"><div class="dateb"><b>31/12 – 03/01</b><small>2026 – 2027</small></div><div class="body"><h3 title="Thiền viện Trúc Lâm Đại Giác">Thiền viện Trúc Lâm Đại Giác</h3><div class="when">Sapa – Lào Cai</div><div class="note">31/12/2026 – 03/01/2027 · Khóa tu năm mới, 4 ngày 3 đêm</div><a class="btn" href="#sapa">Xem chi tiết</a></div></div><div class="tripc"><div class="dateb"><b>31/12 – 01/01</b><small>2026 – 2027</small></div><div class="body"><h3 title="Chùa Hưng Phúc">Chùa Hưng Phúc</h3><div class="when">Bắc Ninh</div><div class="note">31/12/2026 – 01/01/2027 · Khóa tu đón năm mới, 2 ngày 1 đêm · Chi phí xe 150.000đ</div><a class="btn" href="#hung-phuc">Xem chi tiết</a></div></div><div class="tripc"><div class="dateb"><b>14 – 15/02</b><small>2027</small></div><div class="body"><h3 title="Suối Nguồn Tuệ Giác">Suối Nguồn Tuệ Giác</h3><div class="when">Yên Tử – Quảng Ninh</div><div class="note">14/02 – 15/02/2027 · 2 ngày. Chi phí và lịch trình đang cập nhật</div><a class="btn" href="#yen-tu">Xem chi tiết</a></div></div></div>
 </div></section>
 </main>
 
 <main data-v="sapa" id="sapa" data-parent="khoa-tu">
-<div class="back"><div class="in"><a href="#khoa-tu">← Tất cả khóa tu</a></div></div>
+<div class="back"><div class="in"><a href="#khoa-tu">← Tất cả khóa tu</a></div></div>
 <header class="hero"><div class="in">
   <div>
-    <div class="kicker">Khóa Tu Sinh Viên · Hành trình trở về, đón năm mới trong an yên</div>
-    <h1>Khóa tu năm mới tại Sapa 2027</h1>
-    <p class="lede">Sau một năm bộn bề, hãy dành cho mình 4 ngày sống chậm giữa núi rừng Sapa: ngồi thiền, nghe pháp, tụng kinh và đón năm mới bằng hơi thở tỉnh thức cùng những người bạn đồng tu.</p>
-    <div class="facts" id="facts"><div><small>Thời gian</small><strong><span style="white-space:nowrap">31/12/2026 –</span><br>03/01/2027</strong></div><div><small>Khởi hành</small><strong><span style="white-space:nowrap">22h00 ngày 30/12/2026</span><br>Từ Hà Nội</strong></div><div><small>Địa điểm</small><strong>Thiền viện Trúc Lâm <span style="white-space:nowrap">Đại Giác</span><br><span style="white-space:nowrap">Sapa – Lào Cai</span></strong></div><div><small>Chi phí</small><strong>700.000đ / khóa sinh</strong></div><div><small>Điểm đón</small><strong>489 Hoàng Quốc Việt<br>336 Nguyễn Trãi<br>Đại học Xây Dựng</strong></div></div>
+    <div class="kicker">Khóa Tu Sinh Viên · Hành trình trở về, đón năm mới trong an yên</div>
+    <h1>Khóa tu năm mới tại Sapa 2027</h1>
+    <p class="lede">Sau một năm bộn bề, hãy dành cho mình 4 ngày sống chậm giữa núi rừng Sapa: ngồi thiền, nghe pháp, tụng kinh và đón năm mới bằng hơi thở tỉnh thức cùng những người bạn đồng tu.</p>
+    <div class="facts" id="facts"><div><small>Thời gian</small><strong><span style="white-space:nowrap">31/12/2026 –</span><br>03/01/2027</strong></div><div><small>Khởi hành</small><strong><span style="white-space:nowrap">22h00 ngày 30/12/2026</span><br>Từ Hà Nội</strong></div><div><small>Địa điểm</small><strong>Thiền viện Trúc Lâm <span style="white-space:nowrap">Đại Giác</span><br><span style="white-space:nowrap">Sapa – Lào Cai</span></strong></div><div><small>Chi phí</small><strong>700.000đ / khóa sinh</strong></div><div><small>Điểm đón</small><strong>489 Hoàng Quốc Việt<br>336 Nguyễn Trãi<br>Đại học Xây Dựng</strong></div></div>
     <div class="row">
       <a class="btn" id="regTop" href="https://forms.gle/k14gGyfC3XDLeT4y7" target="_blank" rel="noopener">Đăng ký tham gia</a>
       <a class="btn alt" href="#lich-trinh">Xem lịch trình</a>
@@ -244,13 +245,13 @@ body{padding-bottom:72px}
 
 <section class="band" id="lich-trinh"><div class="in two">
   <div>
-    <h2>Lịch trình 4 ngày 3 đêm</h2>
-    <p>Đoàn đi xe đêm từ Hà Nội, đến Sapa sáng 31/12 và cùng nhau đón giao thừa trong không khí thiền môn.</p>
-    <ol class="trip" id="trip"><li class=""><time>Đêm 30/12</time><div>22h00 xe đón tại 489 Hoàng Quốc Việt, 336 Nguyễn Trãi và Đại học Xây Dựng, xuất phát đi Sapa.</div></li><li class=""><time>31/12</time><div>Đến Sapa, ổn định nơi lưu trú, bắt đầu tu học và thiền tập.</div></li><li class="hl"><time>01/01</time><div>Đón năm mới trong tỉnh thức: thiền, tụng kinh và nghe pháp.</div></li><li class=""><time>02/01</time><div>Tiếp tục tu học, giao lưu, chia sẻ và nuôi dưỡng tâm an.</div></li><li class=""><time>03/01</time><div>Hoàn mãn khóa tu, tham quan tự do tại Sapa, khởi hành về Hà Nội.</div></li></ol>
+    <h2>Lịch trình 4 ngày 3 đêm</h2>
+    <p>Đoàn đi xe đêm từ Hà Nội, đến Sapa sáng 31/12 và cùng nhau đón giao thừa trong không khí thiền môn.</p>
+    <ol class="trip" id="trip"><li class=""><time>Đêm 30/12</time><div>22h00 xe đón tại 489 Hoàng Quốc Việt, 336 Nguyễn Trãi và Đại học Xây Dựng, xuất phát đi Sapa.</div></li><li class=""><time>31/12</time><div>Đến Sapa, ổn định nơi lưu trú, bắt đầu tu học và thiền tập.</div></li><li class="hl"><time>01/01</time><div>Đón năm mới trong tỉnh thức: thiền, tụng kinh và nghe pháp.</div></li><li class=""><time>02/01</time><div>Tiếp tục tu học, giao lưu, chia sẻ và nuôi dưỡng tâm an.</div></li><li class=""><time>03/01</time><div>Hoàn mãn khóa tu, tham quan tự do tại Sapa, khởi hành về Hà Nội.</div></li></ol>
   </div>
   <div>
-    <h2>Trong khóa tu, bạn sẽ</h2>
-    <ul class="acts" id="acts"><li>Thực tập thiền tọa, thiền hành và chánh niệm.</li><li>Tham gia các thời khóa tụng kinh, nghe pháp.</li><li>Nuôi dưỡng lòng từ bi, sự biết ơn và yêu thương.</li><li>Giao lưu, chia sẻ, kết nối cùng những người bạn đồng tu.</li><li>Nhìn lại năm cũ, phát nguyện những điều thiện lành cho năm mới.</li></ul>
+    <h2>Trong khóa tu, bạn sẽ</h2>
+    <ul class="acts" id="acts"><li>Thực tập thiền tọa, thiền hành và chánh niệm.</li><li>Tham gia các thời khóa tụng kinh, nghe pháp.</li><li>Nuôi dưỡng lòng từ bi, sự biết ơn và yêu thương.</li><li>Giao lưu, chia sẻ, kết nối cùng những người bạn đồng tu.</li><li>Nhìn lại năm cũ, phát nguyện những điều thiện lành cho năm mới.</li></ul>
   </div>
 </div></section>
 
@@ -259,24 +260,24 @@ body{padding-bottom:72px}
     <div>
       <h2>Chi phí tham gia</h2>
       <div class="num">700.000đ</div>
-      <p style="margin-top:8px">cho mỗi khóa sinh</p>
+      <p style="margin-top:8px">cho mỗi khóa sinh</p>
     </div>
     <div>
       <h3>Đã bao gồm</h3>
       <ul>
-        <li>Xe đưa đón Hà Nội – Sapa – Hà Nội</li>
-        <li>Một phần kinh phí hỗ trợ ăn uống trong thời gian khóa tu</li>
+        <li>Xe đưa đón Hà Nội – Sapa – Hà Nội</li>
+        <li>Một phần kinh phí hỗ trợ ăn uống trong thời gian khóa tu</li>
       </ul>
-      <p class="note" style="margin-top:14px">Đăng ký qua form trước, sau đó chuyển khoản theo thông tin dưới đây.</p>
+      <p class="note" style="margin-top:14px">Đăng ký qua form trước, sau đó chuyển khoản theo thông tin dưới đây.</p>
       <div class="bank">
         <h3>Chuyển khoản</h3>
         <dl>
           <dt>Số tài khoản</dt><dd><b class="stk">3753</b> <button type="button" class="copy" data-copy="3753">Sao chép</button></dd>
-          <dt>Ngân hàng</dt><dd>MB Bank (Ngân hàng Quân Đội)</dd>
-          <dt>Chủ tài khoản</dt><dd>NGUYỄN XUÂN TRƯỜNG</dd>
+          <dt>Ngân hàng</dt><dd>MB Bank (Ngân hàng Quân Đội)</dd>
+          <dt>Chủ tài khoản</dt><dd>NGUYỄN XUÂN TRƯỜNG</dd>
           <dt>Nội dung</dt><dd>Họ tên – Số điện thoại – SAPA</dd>
         </dl>
-        <p class="warn">Ban tổ chức chỉ dùng duy nhất số tài khoản này. Không chuyển tiền vào bất kỳ tài khoản nào khác.</p>
+        <p class="warn">Ban tổ chức chỉ dùng duy nhất số tài khoản này. Không chuyển tiền vào bất kỳ tài khoản nào khác.</p>
       </div>
     </div>
   </div>
@@ -287,15 +288,15 @@ body{padding-bottom:72px}
 <section class="band" id="luu-y"><div class="in">
   <h2>Một số lưu ý</h2>
   <p>Giữ nội quy là cách mình tôn trọng không gian tu học và giúp cả đại chúng được an.</p>
-  <ol class="rules" id="rules"><li>Không tự ý rời khỏi khu vực tổ chức trong thời gian khóa tu.</li><li>Tuân thủ nội quy và thời khóa chung của đại chúng.</li><li>Giữ gìn sự thanh tịnh, tinh thần hòa hợp và tôn trọng không gian tu học.</li><li>Điện thoại được ban tổ chức thu giữ trong suốt khóa tu và trả lại khi hoàn mãn.</li><li>Ăn chay, không dùng rượu bia, thuốc lá trong suốt hành trình.</li><li>Có mặt đúng giờ tại điểm đón để cả đoàn khởi hành đúng 22h00.</li></ol>
+  <ol class="rules" id="rules"><li>Không tự ý rời khỏi khu vực tổ chức trong thời gian khóa tu.</li><li>Tuân thủ nội quy và thời khóa chung của đại chúng.</li><li>Giữ gìn sự thanh tịnh, tinh thần hòa hợp và tôn trọng không gian tu học.</li><li>Điện thoại được ban tổ chức thu giữ trong suốt khóa tu và trả lại khi hoàn mãn.</li><li>Ăn chay, không dùng rượu bia, thuốc lá trong suốt hành trình.</li><li>Có mặt đúng giờ tại điểm đón để cả đoàn khởi hành đúng 22h00.</li></ol>
 </div></section>
 
 <section class="band" id="hoi-dap" style="padding-top:0"><div class="in two">
   <div>
     <h2>Câu hỏi thường gặp</h2>
-    <p>Chưa thấy câu trả lời? Nhắn tin Fanpage Khóa Tu Sinh Viên.</p>
+    <p>Chưa thấy câu trả lời? Nhắn tin Fanpage Khóa Tu Sinh Viên.</p>
   </div>
-  <div id="faq"><details><summary>Chi phí 700.000đ đã gồm những gì?</summary><p>Gồm xe di chuyển Hà Nội – Sapa – Hà Nội và một phần kinh phí hỗ trợ ăn uống trong thời gian khóa tu.</p></details><details><summary>Khóa tu có thu điện thoại không?</summary><p>Có. Điện thoại được thu trong thời gian khóa tu để mọi người trọn vẹn tu học. Gia đình có việc gấp có thể nhắn Fanpage để ban tổ chức hỗ trợ.</p></details><details><summary>Tôi chưa từng tham gia khóa tu, có đi được không?</summary><p>Được. Các huynh trưởng sẽ hướng dẫn từ những điều cơ bản như cách ngồi thiền, tụng kinh và sinh hoạt chung.</p></details><details><summary>Xe đón ở đâu?</summary><p>Xe đón tại 3 điểm ở Hà Nội: 489 Hoàng Quốc Việt, 336 Nguyễn Trãi và Đại học Xây Dựng. Bạn chọn điểm gần nhất; giờ đón cụ thể từng điểm sẽ được báo trong nhóm Zalo xe.</p></details><details><summary>Ngày 03/01 mấy giờ về đến Hà Nội?</summary><p>Đoàn khởi hành từ Sapa sau buổi tham quan tự do. Giờ về cụ thể sẽ được thông báo trong khóa tu.</p></details><details><summary>Làm sao biết mình đã đăng ký thành công?</summary><p>Sau khi gửi form, ban tổ chức sẽ liên hệ xác nhận và hướng dẫn chuyển khoản. Khi đã đăng ký và chuyển khoản xong, trước ngày đi 3 ngày bạn sẽ được thêm vào nhóm Zalo xe để nhận thông báo điểm đón, giờ đón và các lưu ý.</p></details></div>
+  <div id="faq"><details><summary>Chi phí 700.000đ đã gồm những gì?</summary><p>Gồm xe di chuyển Hà Nội – Sapa – Hà Nội và một phần kinh phí hỗ trợ ăn uống trong thời gian khóa tu.</p></details><details><summary>Khóa tu có thu điện thoại không?</summary><p>Có. Điện thoại được thu trong thời gian khóa tu để mọi người trọn vẹn tu học. Gia đình có việc gấp có thể nhắn Fanpage để ban tổ chức hỗ trợ.</p></details><details><summary>Tôi chưa từng tham gia khóa tu, có đi được không?</summary><p>Được. Các huynh trưởng sẽ hướng dẫn từ những điều cơ bản như cách ngồi thiền, tụng kinh và sinh hoạt chung.</p></details><details><summary>Xe đón ở đâu?</summary><p>Xe đón tại 3 điểm ở Hà Nội: 489 Hoàng Quốc Việt, 336 Nguyễn Trãi và Đại học Xây Dựng. Bạn chọn điểm gần nhất; giờ đón cụ thể từng điểm sẽ được báo trong nhóm Zalo xe.</p></details><details><summary>Ngày 03/01 mấy giờ về đến Hà Nội?</summary><p>Đoàn khởi hành từ Sapa sau buổi tham quan tự do. Giờ về cụ thể sẽ được thông báo trong khóa tu.</p></details><details><summary>Làm sao biết mình đã đăng ký thành công?</summary><p>Sau khi gửi form, ban tổ chức sẽ liên hệ xác nhận và hướng dẫn chuyển khoản. Khi đã đăng ký và chuyển khoản xong, trước ngày đi 3 ngày bạn sẽ được thêm vào nhóm Zalo xe để nhận thông báo điểm đón, giờ đón và các lưu ý.</p></details></div>
 </div></section>
 
 
@@ -303,13 +304,13 @@ body{padding-bottom:72px}
 </main>
 
 <main data-v="hung-phuc" id="hung-phuc" data-parent="khoa-tu">
-<div class="back"><div class="in"><a href="#khoa-tu">← Tất cả khóa tu</a></div></div>
+<div class="back"><div class="in"><a href="#khoa-tu">← Tất cả khóa tu</a></div></div>
 <header class="hero"><div class="in">
   <div>
-    <div class="kicker">Khóa Tu Sinh Viên · Thắp sáng tuổi trẻ, kiến tạo tương lai</div>
-    <h1>Khóa tu đón năm mới tại <span style="white-space:nowrap">Chùa Hưng Phúc</span></h1>
-    <p class="lede">Khép lại năm 2026 và đón năm mới 2027 trong không gian thiền môn thanh tịnh: nghe pháp, tọa đàm, thắp nến truyền đăng và cùng nhau lễ Phật đón giao thừa.</p>
-    <div class="facts"><div><small>Thời gian</small><strong><span style="white-space:nowrap">31/12/2026 –</span><br>01/01/2027</strong></div><div><small>Thời lượng</small><strong>2 ngày 1 đêm</strong></div><div><small>Địa điểm</small><strong><span style="white-space:nowrap">Chùa Hưng Phúc</span><br>Bắc Ninh</strong></div><div><small>Chi phí xe</small><strong>150.000đ / khóa sinh</strong></div><div><small>Điểm đón</small><strong>489 Hoàng Quốc Việt<br>336 Nguyễn Trãi<br>Đại học Xây Dựng</strong></div></div>
+    <div class="kicker">Khóa Tu Sinh Viên · Thắp sáng tuổi trẻ, kiến tạo tương lai</div>
+    <h1>Khóa tu đón năm mới tại <span style="white-space:nowrap">Chùa Hưng Phúc</span></h1>
+    <p class="lede">Khép lại năm 2026 và đón năm mới 2027 trong không gian thiền môn thanh tịnh: nghe pháp, tọa đàm, thắp nến truyền đăng và cùng nhau lễ Phật đón giao thừa.</p>
+    <div class="facts"><div><small>Thời gian</small><strong><span style="white-space:nowrap">31/12/2026 –</span><br>01/01/2027</strong></div><div><small>Thời lượng</small><strong>2 ngày 1 đêm</strong></div><div><small>Địa điểm</small><strong><span style="white-space:nowrap">Chùa Hưng Phúc</span><br>Bắc Ninh</strong></div><div><small>Chi phí xe</small><strong>150.000đ / khóa sinh</strong></div><div><small>Điểm đón</small><strong>489 Hoàng Quốc Việt<br>336 Nguyễn Trãi<br>Đại học Xây Dựng</strong></div></div>
     <div class="row">
       <a class="btn" href="https://forms.gle/dwgxh9oxGykftGDb9" target="_blank" rel="noopener">Đăng ký tham gia</a>
       <a class="btn alt" href="#hp-lich">Xem lịch trình</a>
@@ -339,20 +340,20 @@ body{padding-bottom:72px}
 
 <section class="band" id="hp-lich"><div class="in two">
   <div>
-    <h2>Lịch trình 2 ngày 1 đêm</h2>
+    <h2>Lịch trình 2 ngày 1 đêm</h2>
     <p>Ngày thứ nhất thắp sáng tuổi trẻ và đón giao thừa tại chùa, ngày thứ hai kiến tạo tương lai và bế mạc lúc chiều.</p>
   </div>
   <div>
-    <h2>Trong khóa tu, bạn sẽ</h2>
-    <ul class="acts"><li>Nghe pháp thoại cùng quý Thầy: “Hiểu mình để làm chủ cuộc đời” và “Tuổi trẻ, lý tưởng và tương lai”.</li><li>Tọa đàm “Bản lĩnh tuổi trẻ” và chương trình “Tuổi trẻ hỏi – Phật pháp trả lời”.</li><li>Đêm thắp sáng tuổi trẻ: thiền trà, tri ân, truyền đăng, phát nguyện.</li><li>Lễ Phật, niệm Phật, cùng nhau đón thời khắc năm mới 2027.</li><li>Workshop “Dấu ấn 2026” và “Bản đồ tương lai 2027”, viết lên Cây khát vọng.</li><li>Sinh hoạt theo gia đình, phụng sự trong chánh niệm.</li></ul>
+    <h2>Trong khóa tu, bạn sẽ</h2>
+    <ul class="acts"><li>Nghe pháp thoại cùng quý Thầy: “Hiểu mình để làm chủ cuộc đời” và “Tuổi trẻ, lý tưởng và tương lai”.</li><li>Tọa đàm “Bản lĩnh tuổi trẻ” và chương trình “Tuổi trẻ hỏi – Phật pháp trả lời”.</li><li>Đêm thắp sáng tuổi trẻ: thiền trà, tri ân, truyền đăng, phát nguyện.</li><li>Lễ Phật, niệm Phật, cùng nhau đón thời khắc năm mới 2027.</li><li>Workshop “Dấu ấn 2026” và “Bản đồ tương lai 2027”, viết lên Cây khát vọng.</li><li>Sinh hoạt theo gia đình, phụng sự trong chánh niệm.</li></ul>
   </div>
 </div>
 <div class="in" style="margin-top:28px"><div class="sched">
-  <h3>Ngày thứ nhất – Thứ Năm, 31/12/2026</h3><p class="theme">Thắp sáng tuổi trẻ – Hiểu mình để làm chủ cuộc đời</p>
-  <div class="scroll"><table class="stack"><thead><tr><th>Thời gian</th><th>Nội dung</th><th>Hình thức triển khai</th></tr></thead><tbody><tr><td><b>08h00 – 08h45</b></td><td>Đón tiếp khóa sinh</td><td>Điểm danh, nhận áo, thẻ tên, tài liệu; phân nhóm, nhận chỗ nghỉ.</td></tr><tr><td><b>09h00 – 09h30</b></td><td>Khởi động, kết nối</td><td>Làm quen, sinh hoạt nhóm và phổ biến an toàn.</td></tr><tr><td><b>09h30 – 10h00</b></td><td>Khai mạc khóa tu</td><td>Nghi thức Phật giáo, văn nghệ, đạo từ, nội quy.</td></tr><tr><td><b>10h00 – 10h10</b></td><td>Giải lao</td><td>Ổn định hội trường, uống nước.</td></tr><tr><td><b>10h15 – 11h15</b></td><td>Pháp thoại 1: Hiểu mình để làm chủ cuộc đời</td><td>Giá trị bản thân, trí tuệ, chánh kiến, ý nghĩa tuổi trẻ.</td></tr><tr><td><b>11h15 – 11h30</b></td><td>Chuẩn bị thọ trai</td><td>Vệ sinh, xếp hàng, phân luồng theo nhóm.</td></tr><tr><td><b>11h30 – 12h30</b></td><td>Thọ trai trong chánh niệm</td><td>Thực tập biết ơn, trân trọng thực phẩm.</td></tr><tr><td><b>12h30 – 14h00</b></td><td>Thiền buông thư, nghỉ trưa</td><td>Thư giãn thân tâm, nghỉ ngơi.</td></tr><tr><td><b>14h00 – 15h00</b></td><td>Tọa đàm: Bản lĩnh tuổi trẻ</td><td>Đối thoại về học tập, nghề nghiệp, quan hệ, cảm xúc.</td></tr><tr><td><b>15h00 – 15h15</b></td><td>Giải lao</td><td>Uống nước, chuẩn bị hoạt động nhóm.</td></tr><tr><td><b>15h15 – 16h00</b></td><td>Sinh hoạt theo gia đình</td><td>Với sự hướng dẫn của Quý Thầy.</td></tr><tr><td><b>16h00 – 17h00</b></td><td>Workshop: Dấu ấn 2026</td><td>Nhìn lại thành tựu, bài học, điều cần chuyển hóa.</td></tr><tr><td><b>17h00 – 17h30</b></td><td>Phụng sự trong chánh niệm</td><td>Công quả, vệ sinh không gian sinh hoạt.</td></tr><tr><td><b>17h30 – 18h00</b></td><td>Vệ sinh cá nhân</td><td>Chuẩn bị cơm tối.</td></tr><tr><td><b>18h00 – 18h45</b></td><td>Thọ trai</td><td>Dùng cơm tối trong chánh niệm.</td></tr><tr><td><b>18h45 – 20h00</b></td><td>Nghỉ ngơi, chuẩn bị truyền đăng</td><td>Sinh hoạt nhóm nhẹ, chuẩn bị nến điện, tâm nguyện.</td></tr><tr class=hl><td><b>21h00 – 22h30</b></td><td>Đêm thắp sáng tuổi trẻ</td><td>Thiền trà, tri ân, truyền đăng, phát nguyện, trò chuyện cùng quý Thầy.</td></tr><tr><td><b>22h30 – 23h30</b></td><td>Sinh hoạt theo gia đình, nghỉ</td><td>Chia sẻ, vệ sinh cá nhân, nghỉ ngơi tự nguyện.</td></tr><tr><td><b>23h30 – 00h00</b></td><td>Lễ Phật, niệm Phật</td><td>Tĩnh tâm, đón thời khắc năm mới.</td></tr><tr class=hl><td><b>00h00 – 00h15*</b></td><td>Chào năm mới 2027</td><td>Lời chúc phúc, sinh hoạt nhẹ, hạn chế tiếng ồn.</td></tr><tr><td><b>00h15 – 08h00*</b></td><td>Chỉ tịnh, nghỉ đêm</td><td>Nghỉ ngơi; trực an ninh và y tế theo ca.</td></tr></tbody></table></div>
+  <h3>Ngày thứ nhất – Thứ Năm, 31/12/2026</h3><p class="theme">Thắp sáng tuổi trẻ – Hiểu mình để làm chủ cuộc đời</p>
+  <div class="scroll"><table class="stack"><thead><tr><th>Thời gian</th><th>Nội dung</th><th>Hình thức triển khai</th></tr></thead><tbody><tr><td><b>08h00 – 08h45</b></td><td>Đón tiếp khóa sinh</td><td>Điểm danh, nhận áo, thẻ tên, tài liệu; phân nhóm, nhận chỗ nghỉ.</td></tr><tr><td><b>09h00 – 09h30</b></td><td>Khởi động, kết nối</td><td>Làm quen, sinh hoạt nhóm và phổ biến an toàn.</td></tr><tr><td><b>09h30 – 10h00</b></td><td>Khai mạc khóa tu</td><td>Nghi thức Phật giáo, văn nghệ, đạo từ, nội quy.</td></tr><tr><td><b>10h00 – 10h10</b></td><td>Giải lao</td><td>Ổn định hội trường, uống nước.</td></tr><tr><td><b>10h15 – 11h15</b></td><td>Pháp thoại 1: Hiểu mình để làm chủ cuộc đời</td><td>Giá trị bản thân, trí tuệ, chánh kiến, ý nghĩa tuổi trẻ.</td></tr><tr><td><b>11h15 – 11h30</b></td><td>Chuẩn bị thọ trai</td><td>Vệ sinh, xếp hàng, phân luồng theo nhóm.</td></tr><tr><td><b>11h30 – 12h30</b></td><td>Thọ trai trong chánh niệm</td><td>Thực tập biết ơn, trân trọng thực phẩm.</td></tr><tr><td><b>12h30 – 14h00</b></td><td>Thiền buông thư, nghỉ trưa</td><td>Thư giãn thân tâm, nghỉ ngơi.</td></tr><tr><td><b>14h00 – 15h00</b></td><td>Tọa đàm: Bản lĩnh tuổi trẻ</td><td>Đối thoại về học tập, nghề nghiệp, quan hệ, cảm xúc.</td></tr><tr><td><b>15h00 – 15h15</b></td><td>Giải lao</td><td>Uống nước, chuẩn bị hoạt động nhóm.</td></tr><tr><td><b>15h15 – 16h00</b></td><td>Sinh hoạt theo gia đình</td><td>Với sự hướng dẫn của Quý Thầy.</td></tr><tr><td><b>16h00 – 17h00</b></td><td>Workshop: Dấu ấn 2026</td><td>Nhìn lại thành tựu, bài học, điều cần chuyển hóa.</td></tr><tr><td><b>17h00 – 17h30</b></td><td>Phụng sự trong chánh niệm</td><td>Công quả, vệ sinh không gian sinh hoạt.</td></tr><tr><td><b>17h30 – 18h00</b></td><td>Vệ sinh cá nhân</td><td>Chuẩn bị cơm tối.</td></tr><tr><td><b>18h00 – 18h45</b></td><td>Thọ trai</td><td>Dùng cơm tối trong chánh niệm.</td></tr><tr><td><b>18h45 – 20h00</b></td><td>Nghỉ ngơi, chuẩn bị truyền đăng</td><td>Sinh hoạt nhóm nhẹ, chuẩn bị nến điện, tâm nguyện.</td></tr><tr class=hl><td><b>21h00 – 22h30</b></td><td>Đêm thắp sáng tuổi trẻ</td><td>Thiền trà, tri ân, truyền đăng, phát nguyện, trò chuyện cùng quý Thầy.</td></tr><tr><td><b>22h30 – 23h30</b></td><td>Sinh hoạt theo gia đình, nghỉ</td><td>Chia sẻ, vệ sinh cá nhân, nghỉ ngơi tự nguyện.</td></tr><tr><td><b>23h30 – 00h00</b></td><td>Lễ Phật, niệm Phật</td><td>Tĩnh tâm, đón thời khắc năm mới.</td></tr><tr class=hl><td><b>00h00 – 00h15*</b></td><td>Chào năm mới 2027</td><td>Lời chúc phúc, sinh hoạt nhẹ, hạn chế tiếng ồn.</td></tr><tr><td><b>00h15 – 08h00*</b></td><td>Chỉ tịnh, nghỉ đêm</td><td>Nghỉ ngơi; trực an ninh và y tế theo ca.</td></tr></tbody></table></div>
   <p class="note">* Thời gian từ 00h00 thuộc ngày 01/01/2027.</p>
-  <h3 style="margin-top:32px">Ngày thứ hai – Thứ Sáu, 01/01/2027</h3><p class="theme">Kiến tạo tương lai – Chuyển hóa thành hành động</p>
-  <div class="scroll"><table class="stack"><thead><tr><th>Thời gian</th><th>Nội dung</th><th>Hình thức triển khai</th></tr></thead><tbody><tr><td><b>08h00 – 08h30</b></td><td>Thức chúng</td><td>Vệ sinh cá nhân, chuẩn bị thời khóa sáng.</td></tr><tr><td><b>08h30 – 09h00</b></td><td>Điểm tâm</td><td>Dùng bữa sáng theo nhóm.</td></tr><tr><td><b>09h00 – 09h30</b></td><td>Tụng kinh Hạnh phúc</td><td>Tụng kinh, thực tập chánh niệm.</td></tr><tr><td><b>09h30 – 10h30</b></td><td>Pháp thoại 2: Tuổi trẻ, lý tưởng và tương lai</td><td>Nhân quả, chánh mạng, đạo đức, trách nhiệm.</td></tr><tr><td><b>10h30 – 10h45</b></td><td>Giải lao</td><td>Uống nước, ổn định nhóm.</td></tr><tr class=hl><td><b>10h45 – 11h15</b></td><td>Cây khát vọng 2027</td><td>Viết một ước mơ, một tâm nguyện và một hành động.</td></tr><tr><td><b>11h15 – 11h30</b></td><td>Chuẩn bị thọ trai</td><td>Vệ sinh, di chuyển theo nhóm.</td></tr><tr><td><b>11h30 – 12h15</b></td><td>Thọ trai</td><td>Dùng cơm trưa.</td></tr><tr><td><b>12h15 – 13h45</b></td><td>Nghỉ trưa</td><td>Nghỉ ngơi, thu dọn hành lý.</td></tr><tr><td><b>13h45 – 14h00</b></td><td>Ổn định đại chúng</td><td>Điểm danh, chuẩn bị đối thoại.</td></tr><tr><td><b>14h00 – 15h15</b></td><td>Tuổi trẻ hỏi – Phật pháp trả lời</td><td>Giải đáp những vấn đề trong đời sống hiện đại.</td></tr><tr><td><b>15h15 – 15h30</b></td><td>Giải lao</td><td>Chuẩn bị tài liệu workshop.</td></tr><tr><td><b>15h30 – 16h30</b></td><td>Workshop: Bản đồ tương lai 2027</td><td>Xây dựng mục tiêu học tập, nghề nghiệp, gia đình, sức khỏe và phụng sự.</td></tr><tr><td><b>16h30 – 16h45</b></td><td>365 ngày sống đẹp</td><td>Phát động cam kết 21 ngày thực hành chánh niệm, việc thiện và thói quen tốt.</td></tr><tr class=hl><td><b>16h45 – 17h15</b></td><td>Lễ bế mạc</td><td>Chia sẻ, đạo từ, tri ân, trao quà lưu niệm, hồi hướng.</td></tr><tr><td><b>17h15 – 17h40</b></td><td>Chụp ảnh lưu niệm</td><td>Chụp ảnh, nhận hành lý, kiểm tra quân số.</td></tr><tr><td><b>17h40 – 18h00</b></td><td>Tiễn khóa sinh, kết thúc</td><td>Điều phối ra về theo nhóm; bàn giao người cần hỗ trợ.</td></tr></tbody></table></div>
+  <h3 style="margin-top:32px">Ngày thứ hai – Thứ Sáu, 01/01/2027</h3><p class="theme">Kiến tạo tương lai – Chuyển hóa thành hành động</p>
+  <div class="scroll"><table class="stack"><thead><tr><th>Thời gian</th><th>Nội dung</th><th>Hình thức triển khai</th></tr></thead><tbody><tr><td><b>08h00 – 08h30</b></td><td>Thức chúng</td><td>Vệ sinh cá nhân, chuẩn bị thời khóa sáng.</td></tr><tr><td><b>08h30 – 09h00</b></td><td>Điểm tâm</td><td>Dùng bữa sáng theo nhóm.</td></tr><tr><td><b>09h00 – 09h30</b></td><td>Tụng kinh Hạnh phúc</td><td>Tụng kinh, thực tập chánh niệm.</td></tr><tr><td><b>09h30 – 10h30</b></td><td>Pháp thoại 2: Tuổi trẻ, lý tưởng và tương lai</td><td>Nhân quả, chánh mạng, đạo đức, trách nhiệm.</td></tr><tr><td><b>10h30 – 10h45</b></td><td>Giải lao</td><td>Uống nước, ổn định nhóm.</td></tr><tr class=hl><td><b>10h45 – 11h15</b></td><td>Cây khát vọng 2027</td><td>Viết một ước mơ, một tâm nguyện và một hành động.</td></tr><tr><td><b>11h15 – 11h30</b></td><td>Chuẩn bị thọ trai</td><td>Vệ sinh, di chuyển theo nhóm.</td></tr><tr><td><b>11h30 – 12h15</b></td><td>Thọ trai</td><td>Dùng cơm trưa.</td></tr><tr><td><b>12h15 – 13h45</b></td><td>Nghỉ trưa</td><td>Nghỉ ngơi, thu dọn hành lý.</td></tr><tr><td><b>13h45 – 14h00</b></td><td>Ổn định đại chúng</td><td>Điểm danh, chuẩn bị đối thoại.</td></tr><tr><td><b>14h00 – 15h15</b></td><td>Tuổi trẻ hỏi – Phật pháp trả lời</td><td>Giải đáp những vấn đề trong đời sống hiện đại.</td></tr><tr><td><b>15h15 – 15h30</b></td><td>Giải lao</td><td>Chuẩn bị tài liệu workshop.</td></tr><tr><td><b>15h30 – 16h30</b></td><td>Workshop: Bản đồ tương lai 2027</td><td>Xây dựng mục tiêu học tập, nghề nghiệp, gia đình, sức khỏe và phụng sự.</td></tr><tr><td><b>16h30 – 16h45</b></td><td>365 ngày sống đẹp</td><td>Phát động cam kết 21 ngày thực hành chánh niệm, việc thiện và thói quen tốt.</td></tr><tr class=hl><td><b>16h45 – 17h15</b></td><td>Lễ bế mạc</td><td>Chia sẻ, đạo từ, tri ân, trao quà lưu niệm, hồi hướng.</td></tr><tr><td><b>17h15 – 17h40</b></td><td>Chụp ảnh lưu niệm</td><td>Chụp ảnh, nhận hành lý, kiểm tra quân số.</td></tr><tr><td><b>17h40 – 18h00</b></td><td>Tiễn khóa sinh, kết thúc</td><td>Điều phối ra về theo nhóm; bàn giao người cần hỗ trợ.</td></tr></tbody></table></div>
   <p class="note">Ban tổ chức bố trí thời gian nghỉ, nước uống và hỗ trợ sức khỏe xuyên suốt; có thể điều chỉnh thời khóa khi cần để bảo đảm an toàn.</p>
 </div></div></section>
 
@@ -361,53 +362,53 @@ body{padding-bottom:72px}
     <div>
       <h2>Chi phí tham gia</h2>
       <div class="num">150.000đ</div>
-      <p style="margin-top:8px">chi phí xe cho mỗi khóa sinh</p>
+      <p style="margin-top:8px">chi phí xe cho mỗi khóa sinh</p>
     </div>
     <div>
       <h3>Đã bao gồm</h3>
-      <ul><li>Xe đưa đón Hà Nội – Chùa Hưng Phúc – Hà Nội</li></ul>
+      <ul><li>Xe đưa đón Hà Nội – Chùa Hưng Phúc – Hà Nội</li></ul>
       <h3 style="margin-top:14px">Điểm đón</h3>
-      <ul><li>489 Hoàng Quốc Việt</li><li>336 Nguyễn Trãi</li><li>Đại học Xây Dựng</li></ul>
-      <p class="note" style="margin-top:14px">Đăng ký qua form trước, sau đó chuyển khoản theo thông tin dưới đây.</p>
+      <ul><li>489 Hoàng Quốc Việt</li><li>336 Nguyễn Trãi</li><li>Đại học Xây Dựng</li></ul>
+      <p class="note" style="margin-top:14px">Đăng ký qua form trước, sau đó chuyển khoản theo thông tin dưới đây.</p>
       <div class="bank">
         <h3>Chuyển khoản</h3>
         <dl>
           <dt>Số tài khoản</dt><dd><b class="stk">3753</b> <button type="button" class="copy" data-copy="3753">Sao chép</button></dd>
-          <dt>Ngân hàng</dt><dd>MB Bank (Ngân hàng Quân Đội)</dd>
-          <dt>Chủ tài khoản</dt><dd>NGUYỄN XUÂN TRƯỜNG</dd>
+          <dt>Ngân hàng</dt><dd>MB Bank (Ngân hàng Quân Đội)</dd>
+          <dt>Chủ tài khoản</dt><dd>NGUYỄN XUÂN TRƯỜNG</dd>
           <dt>Nội dung</dt><dd>Họ tên – Số điện thoại – HUNG PHUC</dd>
         </dl>
-        <p class="warn">Ban tổ chức chỉ dùng duy nhất số tài khoản này. Không chuyển tiền vào bất kỳ tài khoản nào khác.</p>
+        <p class="warn">Ban tổ chức chỉ dùng duy nhất số tài khoản này. Không chuyển tiền vào bất kỳ tài khoản nào khác.</p>
       </div>
     </div>
   </div>
-  <h3 style="margin-top:28px">Cần chuẩn bị gì</h3><p>Tháng 12 ở Bắc Ninh trời lạnh, nhất là đêm giao thừa. Mang gọn nhẹ, đủ cho 2 ngày 1 đêm.</p>
-  <div class="grid3" style="margin-top:12px"><div class="pack"><h3>Giữ ấm</h3><ul><li>Áo khoác, áo len cho buổi tối và đêm giao thừa</li><li>Tất, khăn quàng</li><li>Giày hoặc dép dễ tháo khi vào chánh điện</li></ul></div><div class="pack"><h3>Trang phục</h3><ul><li>Quần áo kín đáo, màu nhã</li><li>Một bộ đồ để ngủ qua đêm</li><li>Áo khóa tu được phát khi đón tiếp</li></ul></div><div class="pack"><h3>Cá nhân</h3><ul><li>Căn cước công dân</li><li>Đồ vệ sinh cá nhân, thuốc dùng riêng</li><li>Bình nước, sổ tay và bút</li></ul></div></div>
+  <h3 style="margin-top:28px">Cần chuẩn bị gì</h3><p>Tháng 12 ở Bắc Ninh trời lạnh, nhất là đêm giao thừa. Mang gọn nhẹ, đủ cho 2 ngày 1 đêm.</p>
+  <div class="grid3" style="margin-top:12px"><div class="pack"><h3>Giữ ấm</h3><ul><li>Áo khoác, áo len cho buổi tối và đêm giao thừa</li><li>Tất, khăn quàng</li><li>Giày hoặc dép dễ tháo khi vào chánh điện</li></ul></div><div class="pack"><h3>Trang phục</h3><ul><li>Quần áo kín đáo, màu nhã</li><li>Một bộ đồ để ngủ qua đêm</li><li>Áo khóa tu được phát khi đón tiếp</li></ul></div><div class="pack"><h3>Cá nhân</h3><ul><li>Căn cước công dân</li><li>Đồ vệ sinh cá nhân, thuốc dùng riêng</li><li>Bình nước, sổ tay và bút</li></ul></div></div>
 </div></section>
 
 <section class="band"><div class="in">
   <h2>Một số lưu ý</h2>
   <p>Giữ nội quy là cách mình tôn trọng không gian tu học và giúp cả đại chúng được an.</p>
-  <ol class="rules"><li>Có mặt đúng giờ tại điểm đón để kịp giờ đón tiếp 08h00 ngày 31/12 tại chùa.</li><li>Không tự ý rời khỏi khu vực tổ chức trong thời gian khóa tu.</li><li>Tuân thủ nội quy và thời khóa chung của đại chúng, đi theo gia đình được phân.</li><li>Giữ gìn sự thanh tịnh, tinh thần hòa hợp và tôn trọng không gian tu học.</li><li>Ăn chay, không dùng rượu bia, thuốc lá trong suốt khóa tu.</li><li>Giữ yên lặng sau giờ chỉ tịnh để mọi người được nghỉ ngơi.</li></ol>
+  <ol class="rules"><li>Có mặt đúng giờ tại điểm đón để kịp giờ đón tiếp 08h00 ngày 31/12 tại chùa.</li><li>Không tự ý rời khỏi khu vực tổ chức trong thời gian khóa tu.</li><li>Tuân thủ nội quy và thời khóa chung của đại chúng, đi theo gia đình được phân.</li><li>Giữ gìn sự thanh tịnh, tinh thần hòa hợp và tôn trọng không gian tu học.</li><li>Ăn chay, không dùng rượu bia, thuốc lá trong suốt khóa tu.</li><li>Giữ yên lặng sau giờ chỉ tịnh để mọi người được nghỉ ngơi.</li></ol>
 </div></section>
 
 <section class="band" style="padding-top:0"><div class="in two">
   <div>
     <h2>Câu hỏi thường gặp</h2>
-    <p>Chưa thấy câu trả lời? Nhắn tin Fanpage Khóa Tu Sinh Viên.</p>
+    <p>Chưa thấy câu trả lời? Nhắn tin Fanpage Khóa Tu Sinh Viên.</p>
     <div class="row"><a class="btn" href="https://forms.gle/dwgxh9oxGykftGDb9" target="_blank" rel="noopener">Đăng ký tham gia</a><a class="btn alt" href="https://www.facebook.com/profile.php?id=61566966000839" target="_blank" rel="noopener">Nhắn tin Fanpage</a></div>
   </div>
-  <div><details><summary>Khóa tu kéo dài bao lâu?</summary><p>Hai ngày một đêm: đón tiếp từ 08h00 ngày 31/12/2026, kết thúc khoảng 18h00 ngày 01/01/2027.</p></details><details><summary>Có được ở lại qua đêm giao thừa không?</summary><p>Có. Khóa sinh lễ Phật, niệm Phật đón năm mới cùng đại chúng, sau đó nghỉ đêm tại chùa đến sáng 01/01.</p></details><details><summary>Tôi chưa từng tham gia khóa tu, có đi được không?</summary><p>Được. Các huynh trưởng và quý Thầy sẽ hướng dẫn từ những điều cơ bản.</p></details><details><summary>Chi phí bao nhiêu?</summary><p>150.000đ cho mỗi khóa sinh, là chi phí xe đưa đón Hà Nội – Chùa Hưng Phúc – Hà Nội. Chuyển khoản vào STK 3753, MB Bank, chủ TK Nguyễn Xuân Trường.</p></details><details><summary>Xe đón ở đâu?</summary><p>Xe đón tại 3 điểm ở Hà Nội: 489 Hoàng Quốc Việt, 336 Nguyễn Trãi và Đại học Xây Dựng. Bạn chọn điểm gần nhất; giờ đón cụ thể sẽ được báo trong nhóm Zalo xe.</p></details><details><summary>Làm sao biết mình đã đăng ký thành công?</summary><p>Sau khi gửi form, ban tổ chức sẽ liên hệ xác nhận. Khi đã đăng ký và chuyển khoản xong, trước ngày đi 3 ngày bạn sẽ được thêm vào nhóm Zalo xe để nhận thông báo điểm đón, giờ đón và các lưu ý.</p></details></div>
+  <div><details><summary>Khóa tu kéo dài bao lâu?</summary><p>Hai ngày một đêm: đón tiếp từ 08h00 ngày 31/12/2026, kết thúc khoảng 18h00 ngày 01/01/2027.</p></details><details><summary>Có được ở lại qua đêm giao thừa không?</summary><p>Có. Khóa sinh lễ Phật, niệm Phật đón năm mới cùng đại chúng, sau đó nghỉ đêm tại chùa đến sáng 01/01.</p></details><details><summary>Tôi chưa từng tham gia khóa tu, có đi được không?</summary><p>Được. Các huynh trưởng và quý Thầy sẽ hướng dẫn từ những điều cơ bản.</p></details><details><summary>Chi phí bao nhiêu?</summary><p>150.000đ cho mỗi khóa sinh, là chi phí xe đưa đón Hà Nội – Chùa Hưng Phúc – Hà Nội. Chuyển khoản vào STK 3753, MB Bank, chủ TK Nguyễn Xuân Trường.</p></details><details><summary>Xe đón ở đâu?</summary><p>Xe đón tại 3 điểm ở Hà Nội: 489 Hoàng Quốc Việt, 336 Nguyễn Trãi và Đại học Xây Dựng. Bạn chọn điểm gần nhất; giờ đón cụ thể sẽ được báo trong nhóm Zalo xe.</p></details><details><summary>Làm sao biết mình đã đăng ký thành công?</summary><p>Sau khi gửi form, ban tổ chức sẽ liên hệ xác nhận. Khi đã đăng ký và chuyển khoản xong, trước ngày đi 3 ngày bạn sẽ được thêm vào nhóm Zalo xe để nhận thông báo điểm đón, giờ đón và các lưu ý.</p></details></div>
 </div></section>
 </main>
 
 <main data-v="yen-tu" id="yen-tu" data-parent="khoa-tu">
-<div class="back"><div class="in"><a href="#khoa-tu">← Tất cả khóa tu</a></div></div>
+<div class="back"><div class="in"><a href="#khoa-tu">← Tất cả khóa tu</a></div></div>
 <section class="band detail"><div class="in">
-  <div class="kicker">Khóa Tu Sinh Viên · Yên Tử</div>
-  <h2>Khóa tu Yên Tử – Suối Nguồn Tuệ Giác</h2>
-  <p class="lede">Về đất tổ Trúc Lâm trên núi Yên Tử, hai ngày tu học giữa núi rừng để nuôi dưỡng tuệ giác và sự bình an trong tâm.</p>
-  <div class="facts dfacts"><div><small>Thời gian</small><strong>14/02 – 15/02/2027</strong></div><div><small>Địa điểm</small><strong>Yên Tử – Quảng Ninh</strong></div><div><small>Thời lượng</small><strong>2 ngày</strong></div><div><small>Chi phí</small><strong>Đang cập nhật</strong></div></div>
+  <div class="kicker">Khóa Tu Sinh Viên · Yên Tử</div>
+  <h2>Khóa tu Yên Tử – Suối Nguồn Tuệ Giác</h2>
+  <p class="lede">Về đất tổ Trúc Lâm trên núi Yên Tử, hai ngày tu học giữa núi rừng để nuôi dưỡng tuệ giác và sự bình an trong tâm.</p>
+  <div class="facts dfacts"><div><small>Thời gian</small><strong>14/02 – 15/02/2027</strong></div><div><small>Địa điểm</small><strong>Yên Tử – Quảng Ninh</strong></div><div><small>Thời lượng</small><strong>2 ngày</strong></div><div><small>Chi phí</small><strong>Đang cập nhật</strong></div></div>
   <div class="pending"><h3>Đăng ký tham gia</h3><p>Lịch trình và chi phí đang được cập nhật. Bấm nút bên dưới để điền form đăng ký, ban tổ chức sẽ liên hệ xác nhận.</p>
   <div class="row"><a class="btn big" href="https://forms.gle/irE8E3tXLyWx1PNq7" target="_blank" rel="noopener">Đăng ký ngay</a><a class="btn alt" href="https://www.facebook.com/profile.php?id=61566966000839" target="_blank" rel="noopener">Nhắn tin Fanpage</a></div></div>
 </div></section>
@@ -418,7 +419,7 @@ body{padding-bottom:72px}
 <section class="band hero hero2"><div class="in" style="padding:0"><div>
   <div class="kicker">Hành Hương Các Chùa</div>
   <h1>Hành hương về các chốn tổ</h1>
-  <p class="lede">Mỗi chuyến hành hương là dịp lễ Phật, nghe quý Thầy giảng về lịch sử ngôi chùa và tập sống chánh niệm trên từng bước chân. Đoàn đi trong ngày hoặc 2 ngày, khởi hành từ Hà Nội.</p>
+  <p class="lede">Mỗi chuyến hành hương là dịp lễ Phật, nghe quý Thầy giảng về lịch sử ngôi chùa và tập sống chánh niệm trên từng bước chân. Đoàn đi trong ngày hoặc 2 ngày, khởi hành từ Hà Nội.</p>
 </div><svg viewBox="0 0 640 420" role="img" aria-label="Cổng tam quan chùa trên núi với bậc đá và mây">
 <defs><linearGradient id="hs" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#f0b860"/><stop offset="1" stop-color="#fbe8c4"/></linearGradient></defs>
 <rect width="640" height="420" fill="url(#hs)"/><circle cx="500" cy="100" r="46" fill="#fff4dc"/>
@@ -438,7 +439,7 @@ body{padding-bottom:72px}
   <h2>Các chuyến sắp tới</h2>
   <div class="pending"><h3>Lịch hành hương sẽ sớm được công bố</h3><p>Ban tổ chức đang lên kế hoạch các chuyến hành hương năm 2027. Theo dõi trang Facebook để nhận thông báo khi mở đăng ký.</p></div>
   <h3 style="margin-top:28px">Những nơi đoàn dự kiến về</h3>
-  <div class="trips" id="hhTrips"><div class="tripc"><h3>Chùa Bái Đính – Tràng An</h3><div class="when">Một ngày, Ninh Bình</div><ul><li>Lễ Phật tại chùa Bái Đính</li><li>Thăm quần thể Tràng An</li><li>Thời gian: sẽ thông báo</li></ul></div><div class="tripc"><h3>Chùa Tam Chúc</h3><div class="when">Một ngày, Hà Nam</div><ul><li>Chiêm bái Tam Thế điện</li><li>Đi thuyền trên hồ Tam Chúc</li><li>Thời gian: sẽ thông báo</li></ul></div><div class="tripc"><h3>Yên Tử</h3><div class="when">Hai ngày, Quảng Ninh</div><ul><li>Lên chùa Đồng, viếng Huệ Quang Kim Tháp</li><li>Tìm hiểu Thiền phái Trúc Lâm</li><li>Thời gian: sẽ thông báo</li></ul></div></div>
+  <div class="trips" id="hhTrips"><div class="tripc"><h3>Chùa Bái Đính – Tràng An</h3><div class="when">Một ngày, Ninh Bình</div><ul><li>Lễ Phật tại chùa Bái Đính</li><li>Thăm quần thể Tràng An</li><li>Thời gian: sẽ thông báo</li></ul></div><div class="tripc"><h3>Chùa Tam Chúc</h3><div class="when">Một ngày, Hà Nam</div><ul><li>Chiêm bái Tam Thế điện</li><li>Đi thuyền trên hồ Tam Chúc</li><li>Thời gian: sẽ thông báo</li></ul></div><div class="tripc"><h3>Yên Tử</h3><div class="when">Hai ngày, Quảng Ninh</div><ul><li>Lên chùa Đồng, viếng Huệ Quang Kim Tháp</li><li>Tìm hiểu Thiền phái Trúc Lâm</li><li>Thời gian: sẽ thông báo</li></ul></div></div>
 </div></section>
 <section class="band brownband"><div class="in two">
   <div><h2>Khi đi hành hương</h2><p>Đến chùa là đến chốn trang nghiêm, mỗi người giữ gìn để cả đoàn đều an vui.</p></div>
@@ -454,7 +455,7 @@ body{padding-bottom:72px}
 <section class="band hero hero2"><div class="in" style="padding:0"><div>
   <div class="kicker">Phụng Sự Các Chùa</div>
   <h1>Góp một bàn tay cho chùa</h1>
-  <p class="lede">Phụng sự là tu tập bằng việc làm. Các phụng sự viên cùng nhau công quả tại các chùa, hỗ trợ các khóa tu, khóa lễ và chương trình thiện nguyện. Ai cũng có thể tham gia, không cần kinh nghiệm.</p>
+  <p class="lede">Phụng sự là tu tập bằng việc làm. Các phụng sự viên cùng nhau công quả tại các chùa, hỗ trợ các khóa tu, khóa lễ và chương trình thiện nguyện. Ai cũng có thể tham gia, không cần kinh nghiệm.</p>
 </div><svg viewBox="0 0 640 420" role="img" aria-label="Đôi tay nâng đèn hoa sen trong sân chùa lúc chiều">
 <defs><linearGradient id="ps" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#7a4a1c"/><stop offset="1" stop-color="#3a220d"/></linearGradient>
 <radialGradient id="glow"><stop offset="0" stop-color="#ffe7a0" stop-opacity=".9"/><stop offset="1" stop-color="#ffe7a0" stop-opacity="0"/></radialGradient></defs>
@@ -473,10 +474,10 @@ body{padding-bottom:72px}
 <path d="M-150 120 L-60 120 L-50 180 L-160 180Z M150 120 L60 120 L50 180 L160 180Z" fill="#8c95a8"/></g></svg></div></section>
 <section class="band"><div class="in">
   <h2>Phụng sự theo từng đợt</h2>
-  <p>Mỗi đợt phụng sự gắn với một khóa tu, khóa lễ hoặc chương trình của chùa. Khi có đợt mới, ban tổ chức sẽ mở đăng ký riêng cho đợt đó.</p>
+  <p>Mỗi đợt phụng sự gắn với một khóa tu, khóa lễ hoặc chương trình của chùa. Khi có đợt mới, ban tổ chức sẽ mở đăng ký riêng cho đợt đó.</p>
   <div class="pending" style="margin-bottom:28px"><h3>Hiện chưa có đợt phụng sự đang mở đăng ký</h3><p>Theo dõi trang Facebook để nhận thông báo đợt phụng sự tiếp theo.</p></div>
   <h3>Những việc phụng sự viên thường làm</h3>
-  <div class="trips" id="psJobs"><div class="tripc"><h3>Công quả tại chùa</h3><div class="when">Cuối tuần</div><ul><li>Dọn dẹp chánh điện, sân chùa</li><li>Lau dọn, sắp xếp kinh sách</li></ul></div><div class="tripc"><h3>Bếp chay</h3><div class="when">Ngày rằm, mùng một</div><ul><li>Nhặt rau, nấu cơm chay cho Phật tử</li><li>Dọn rửa sau bữa ăn</li></ul></div><div class="tripc"><h3>Hỗ trợ khóa tu, khóa lễ</h3><div class="when">Theo từng chương trình</div><ul><li>Đón tiếp, hướng dẫn khóa sinh</li><li>Chụp ảnh, hậu cần, âm thanh</li></ul></div></div>
+  <div class="trips" id="psJobs"><div class="tripc"><h3>Công quả tại chùa</h3><div class="when">Cuối tuần</div><ul><li>Dọn dẹp chánh điện, sân chùa</li><li>Lau dọn, sắp xếp kinh sách</li></ul></div><div class="tripc"><h3>Bếp chay</h3><div class="when">Ngày rằm, mùng một</div><ul><li>Nhặt rau, nấu cơm chay cho Phật tử</li><li>Dọn rửa sau bữa ăn</li></ul></div><div class="tripc"><h3>Hỗ trợ khóa tu, khóa lễ</h3><div class="when">Theo từng chương trình</div><ul><li>Đón tiếp, hướng dẫn khóa sinh</li><li>Chụp ảnh, hậu cần, âm thanh</li></ul></div></div>
 </div></section>
 <section class="band brownband"><div class="in two">
   <div><h2>Trở thành phụng sự viên</h2><p>Chỉ cần ba bước, ban tổ chức sẽ sắp xếp việc phù hợp với thời gian của bạn.</p></div>
@@ -489,12 +490,12 @@ body{padding-bottom:72px}
 </main>
 
 <footer class="band"><div class="in">
-  <div class="flogo"><img src="logo.jpg" alt="" width="56" height="56"><div><b>Phụng Sự Viện Thiện Tâm</b><br>Khóa tu, hành hương và phụng sự các chùa<br>Cầu Giấy, Hà Nội</div></div>
-  <div>Email: phungsuthientam2021@gmail.com<br><a href="https://www.facebook.com/profile.php?id=61566966000839" target="_blank" rel="noopener">Liên hệ qua Fanpage Khóa Tu Sinh Viên</a></div>
+  <div class="flogo"><img src="logo.jpg" alt="" width="56" height="56"><div><b>Phụng Sự Viện Thiện Tâm</b><br>Khóa tu, hành hương và phụng sự các chùa<br>Cầu Giấy, Hà Nội</div></div>
+  <div>Email: phungsuthientam2021@gmail.com<br><a href="https://www.facebook.com/profile.php?id=61566966000839" target="_blank" rel="noopener">Liên hệ qua Fanpage Khóa Tu Sinh Viên</a></div>
   <div>Nam mô Bổn Sư Thích Ca Mâu Ni Phật</div>
 </div></footer>
 
-<nav class="tabbar" aria-label="Menu chính"><a href="#trang-chu" data-nav="trang-chu"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 11 12 4l8 7v9h-5v-6H9v6H4z"/></svg><span>Trang chủ</span></a><a href="#khoa-tu" data-nav="khoa-tu"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20c-4-3-6-6-6-9 2 1 4 3 6 9zm0 0c4-3 6-6 6-9-2 1-4 3-6 9zm0-1c-2-4-2-9 0-14 2 5 2 10 0 14z"/></svg><span>Khóa tu</span></a><a href="#hanh-huong" data-nav="hanh-huong"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 11h18L12 4zM6 11v8M18 11v8M9 19v-5h6v5M3 19h18"/></svg><span>Hành hương</span></a><a href="#phung-su" data-nav="phung-su"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20s-7-4.5-7-10a4 4 0 0 1 7-2.5A4 4 0 0 1 19 10c0 5.5-7 10-7 10z"/></svg><span>Phụng sự</span></a></nav>
+<nav class="tabbar" aria-label="Menu chính"><a href="#trang-chu" data-nav="trang-chu"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 11 12 4l8 7v9h-5v-6H9v6H4z"/></svg><span>Trang chủ</span></a><a href="#khoa-tu" data-nav="khoa-tu"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20c-4-3-6-6-6-9 2 1 4 3 6 9zm0 0c4-3 6-6 6-9-2 1-4 3-6 9zm0-1c-2-4-2-9 0-14 2 5 2 10 0 14z"/></svg><span>Khóa tu</span></a><a href="#hanh-huong" data-nav="hanh-huong"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 11h18L12 4zM6 11v8M18 11v8M9 19v-5h6v5M3 19h18"/></svg><span>Hành hương</span></a><a href="#phung-su" data-nav="phung-su"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20s-7-4.5-7-10a4 4 0 0 1 7-2.5A4 4 0 0 1 19 10c0 5.5-7 10-7 10z"/></svg><span>Phụng sự</span></a></nav>
 <script>
 {
 const views=[...document.querySelectorAll('main[data-v]')];
