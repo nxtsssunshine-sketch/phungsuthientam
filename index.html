@@ -174,6 +174,36 @@ body{padding-bottom:72px}
 .demo{background:var(--brown);color:#f7e6b5;border-bottom:1px solid #ffffff22;text-align:center;font-size:14px;padding:6px 16px}
 @media(max-width:820px){.hero .in,.two,.reg .in,.price{grid-template-columns:minmax(0,1fr)}.hero svg{order:-1}}
 @media(max-width:560px){nav .brand span{display:none}.facts{grid-template-columns:minmax(0,1fr)}.trip li{grid-template-columns:76px minmax(0,1fr)}}
+
+/* cover v2 */
+.cover{background:#2a1a0c;overflow:hidden}
+.coverimg{filter:saturate(1.05) contrast(1.03)}
+.covertxt .in{display:flex!important;flex-direction:column;align-items:center;text-align:center;max-width:860px;margin:0 auto}
+.covertxt .in>*{grid-column:auto!important}
+.covertxt .biglogo{align-self:center!important;width:112px!important;height:112px;border-radius:50%;object-fit:cover;border:3px solid #e0a21a!important;box-shadow:0 0 0 6px #e0a21a33,0 10px 30px #0006;margin:0 0 16px!important;background:#fff}
+.covertxt .kicker{display:flex;align-items:center;gap:14px;color:#f2c45a!important;letter-spacing:.12em;text-transform:uppercase;font-size:13px;font-weight:700}
+.covertxt .kicker::before,.covertxt .kicker::after{content:"";width:48px;height:1px;background:linear-gradient(90deg,transparent,#f2c45a)}
+.covertxt .kicker::after{transform:scaleX(-1)}
+.covertxt h1{margin:10px 0 6px;line-height:1.08;text-shadow:0 4px 24px #0008;letter-spacing:-.01em}
+.covertxt h1 .gold{background:linear-gradient(180deg,#fff0b8 10%,#f4bd3a 90%);-webkit-background-clip:text;background-clip:text;color:transparent}
+.covertxt .lede{max-width:34em;margin:6px auto 0;font-size:clamp(16px,1.4vw,19px)}
+.covertxt .row{justify-content:center;margin-top:22px}
+.covertxt .btn.alt{border:1.5px solid #ffffffb0}
+.nextup{display:flex;flex-wrap:wrap;justify-content:center;gap:8px;margin-top:22px}
+.nextup a{display:inline-flex;gap:8px;align-items:center;padding:7px 14px;border-radius:999px;background:#ffffff14;border:1px solid #ffffff2e;color:#fbe9d2;text-decoration:none;font-size:13.5px;backdrop-filter:blur(6px);-webkit-backdrop-filter:blur(6px);white-space:nowrap}
+.nextup a b{color:#f7c64b}
+.nextup a:hover{background:#ffffff26}
+@media(min-width:900px){.covertxt{background:radial-gradient(120% 90% at 50% 100%,#2a1a0cf5 0%,#2a1a0cd9 45%,#2a1a0c00 100%)!important;padding-top:220px!important}}
+@media(max-width:899px){
+.coverimg{height:clamp(240px,62vw,460px)!important;object-position:center 40%!important;-webkit-mask-image:linear-gradient(#000 70%,transparent);mask-image:linear-gradient(#000 70%,transparent)}
+.covertxt{position:relative!important;background:#2a1a0c!important;color:#fff;margin-top:-70px;padding-top:0!important}
+.covertxt h1{color:#fff;font-size:clamp(32px,8.5vw,44px)}
+.covertxt .lede{color:#f3e3c4}
+.covertxt .biglogo{width:92px!important;height:92px;margin-top:0!important}
+.covertxt .btn{background:#e0a21a;color:#2b1a10}.covertxt .btn.alt{background:transparent;color:#fff}
+.covertxt .kicker{font-size:11.5px;letter-spacing:.1em;gap:10px}.covertxt .kicker::before,.covertxt .kicker::after{width:24px}
+.nextup{display:grid;grid-template-columns:1fr 1fr;width:100%}.nextup a{justify-content:center;font-size:12.5px;padding:8px 10px}
+}
 </style>
 </head>
 <body>
@@ -197,10 +227,11 @@ body{padding-bottom:72px}
   <img class="coverimg" src="cover.jpg" alt="Đại chúng khóa sinh chắp tay chụp ảnh cùng quý Thầy trong chánh điện" width="1800" height="1200">
   <div class="covertxt"><div class="in">
     <img class="biglogo" src="logo.jpg" alt="Logo Phụng Sự Thiện Tâm" width="120" height="120">
-    <div class="kicker">Tu học, hành hương và phụng sự</div>
-    <h1>Phụng Sự Viện Thiện Tâm</h1>
-    <p class="lede">Nơi các bạn trẻ cùng nhau tu học, hành hương về các chốn tổ và góp sức phụng sự các ngôi chùa. Chọn hoạt động bạn quan tâm để xem thông tin và đăng ký.</p>
-    <div class="row"><a class="btn" href="#khoa-tu">Lịch khóa tu sắp tới</a><a class="btn alt" href="#hanh-huong">Lịch hành hương</a><a class="btn alt" href="#phung-su">Lịch phụng sự</a></div>
+    <div class="kicker"><span>Tu học · Hành hương · Phụng sự</span></div>
+    <h1>Phụng Sự Viện <span class="gold">Thiện Tâm</span></h1>
+    <p class="lede">Nơi các bạn trẻ cùng nhau tu học, hành hương về các chốn tổ và góp sức phụng sự các ngôi chùa.</p>
+    <div class="row"><a class="btn" href="#khoa-tu">Lịch khóa tu sắp tới</a><a class="btn alt" href="#hanh-huong">Lịch hành hương</a><a class="btn alt" href="#phung-su">Lịch phụng sự</a></div>
+    <div class="nextup"><a href="#ngoa-van"><b>18/12</b> Ngọa Vân</a><a href="#sapa"><b>31/12</b> Sapa</a><a href="#hung-phuc"><b>31/12</b> Hưng Phúc</a><a href="#yen-tu"><b>14/02</b> Yên Tử</a></div>
   </div></div>
 </header>
 <section class="band" style="padding-bottom:0"><div class="in">
