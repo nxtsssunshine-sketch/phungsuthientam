@@ -155,7 +155,7 @@ footer .flogo{display:flex;gap:14px;align-items:center}footer .flogo img{width:5
 .tabbar{display:none}
 @media(max-width:700px){
 nav .scroll{display:none}nav .brand span{display:inline!important;font-size:16px}
-.tabbar{display:grid;grid-template-columns:repeat(4,1fr);position:fixed;left:0;right:0;bottom:0;top:auto;height:auto;z-index:9;background:var(--brown);padding:6px 4px calc(6px + env(safe-area-inset-bottom,0px));box-shadow:0 -4px 16px #0003}
+.tabbar{display:grid;grid-template-columns:repeat(5,1fr);position:fixed;left:0;right:0;bottom:0;top:auto;height:auto;z-index:9;background:var(--brown);padding:6px 4px calc(6px + env(safe-area-inset-bottom,0px));box-shadow:0 -4px 16px #0003}
 .tabbar a{display:flex;flex-direction:column;align-items:center;gap:2px;color:#e8cfb3;text-decoration:none;font-size:12.5px;min-height:48px;justify-content:center;border-radius:10px}
 .tabbar svg{width:22px;height:22px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linejoin:round}
 .tabbar a.cur{color:#2b1a10;background:#e0a21a;font-weight:700}
@@ -220,6 +220,7 @@ body{padding-bottom:72px}
     <a href="#khoa-tu" data-nav="khoa-tu">Khóa Tu Sinh Viên</a>
     <a href="#hanh-huong" data-nav="hanh-huong">Hành Hương Các Chùa</a>
     <a href="#phung-su" data-nav="phung-su">Phụng Sự Các Chùa</a>
+    <a href="#tinh-nguyen-vien" data-nav="tinh-nguyen-vien">Tình Nguyện Viên</a>
   </div>
 </div></nav>
 
@@ -249,6 +250,7 @@ body{padding-bottom:72px}
     <a class="card" href="#khoa-tu"><svg viewBox="0 0 64 64" aria-hidden="true"><circle cx="32" cy="32" r="31" fill="var(--saf2)"/><path d="M32 48 Q20 36 32 14 Q44 36 32 48Z" fill="#e0a21a"/><path d="M32 48 Q14 42 14 26 Q26 34 32 48Z M32 48 Q50 42 50 26 Q38 34 32 48Z" fill="#b97a10"/></svg><h3>Khóa Tu Sinh Viên</h3><p>Những ngày sống chậm: thiền, tụng kinh, nghe pháp và kết nối bạn đồng tu. Sắp tới là các khóa tu đón năm mới 2027 tại Sapa và Chùa Hưng Phúc (Bắc Ninh), cùng khóa tu Yên Tử tháng 2.</p><span>Xem khóa tu</span></a>
     <a class="card" href="#hanh-huong"><svg viewBox="0 0 64 64" aria-hidden="true"><circle cx="32" cy="32" r="31" fill="var(--saf2)"/><rect x="20" y="30" width="24" height="18" fill="#f3dcbc"/><path d="M28 48v-9a4 4 0 0 1 8 0v9z" fill="#5a2a17"/><path d="M10 32 Q32 20 54 32 L46 26 Q32 18 18 26Z" fill="#8a3a1c"/><rect x="24" y="18" width="16" height="9" fill="#f3dcbc"/><path d="M18 20 Q32 12 46 20 L40 16 Q32 10 24 16Z" fill="#8a3a1c"/><rect x="16" y="48" width="32" height="4" fill="#5a2a17"/></svg><h3>Hành Hương Các Chùa</h3><p>Những chuyến đi chiêm bái các ngôi chùa, lễ Phật và tìm hiểu lịch sử chốn tổ cùng đoàn.</p><span>Xem lịch hành hương</span></a>
     <a class="card" href="#phung-su"><svg viewBox="0 0 64 64" aria-hidden="true"><circle cx="32" cy="32" r="31" fill="var(--saf2)"/><path d="M31 50 L31 22 Q31 14 27 16 L18 36 Q16 42 20 46Z" fill="#e8901c"/><path d="M33 50 L33 22 Q33 14 37 16 L46 36 Q48 42 44 46Z" fill="#c9740f"/><circle cx="32" cy="10" r="3" fill="#e0a21a"/></svg><h3>Phụng Sự Các Chùa</h3><p>Góp sức công quả tại các chùa: dọn dẹp, nấu cơm chay, hỗ trợ khóa lễ và các chương trình thiện nguyện.</p><span>Tham gia phụng sự</span></a>
+    <a class="card" href="#tinh-nguyen-vien"><svg viewBox="0 0 64 64" aria-hidden="true"><circle cx="32" cy="32" r="31" fill="var(--saf2)"/><circle cx="24" cy="24" r="7" fill="#e0a21a"/><circle cx="42" cy="26" r="6" fill="#c98a12"/><path d="M12 50c0-8 5.4-13 12-13s12 5 12 13Z" fill="#8a3a1c"/><path d="M32 50c0-6 4.5-10 10-10s10 4 10 10Z" fill="#5b3415"/></svg><h3>Tình Nguyện Viên</h3><p>Cùng ban tổ chức lo cho các khóa tu, chuyến hành hương: đón tiếp, hậu cần, truyền thông, điều phối.</p><span>Đăng ký làm TNV</span></a>
   </div>
 </div></section>
 </main>
@@ -589,6 +591,35 @@ body{padding-bottom:72px}
   <div class="row"><a class="btn big" href="https://www.facebook.com/profile.php?id=61566966000839" target="_blank" rel="noopener">Nhắn tin Fanpage</a></div>
 </div></section>
 </main>
+<main data-v="tinh-nguyen-vien" id="tinh-nguyen-vien">
+<section class="band detail"><div class="in">
+  <div class="kicker">Tình Nguyện Viên</div>
+  <h1>Cùng nhau làm nên mỗi khóa tu</h1>
+  <p class="lede">Đằng sau mỗi khóa tu, chuyến hành hương là những bạn tình nguyện viên thầm lặng lo từng bữa cơm, từng chuyến xe. Làm tình nguyện viên là phụng sự, cũng là tu tập bằng việc làm. Không cần kinh nghiệm, chỉ cần tấm lòng và tinh thần trách nhiệm.</p>
+  <div class="row" style="margin-top:22px"><a class="btn big" href="https://www.facebook.com/profile.php?id=61566966000839" target="_blank" rel="noopener">Đăng ký làm tình nguyện viên</a><a class="btn alt" href="#tnv-ban">Xem các ban</a></div>
+</div></section>
+
+<section class="band" id="tnv-ban"><div class="in">
+  <h2>Các ban tình nguyện viên</h2>
+  <p>Bạn có thể chọn một hoặc nhiều ban. Ban tổ chức sẽ sắp xếp phù hợp với khả năng và thời gian của bạn.</p>
+  <div class="trips" style="margin-top:16px"><div class="tripc"><h3>Ban đón tiếp</h3><ul><li>Điểm danh, phát áo, thẻ tên, hướng dẫn khóa sinh nhận chỗ nghỉ.</li></ul></div><div class="tripc"><h3>Ban hậu cần</h3><ul><li>Chuẩn bị nước uống, trai soạn, sắp xếp hội trường và vật dụng.</li></ul></div><div class="tripc"><h3>Ban truyền thông</h3><ul><li>Chụp ảnh, quay phim, thiết kế ấn phẩm, đăng bài trên Fanpage.</li></ul></div><div class="tripc"><h3>Ban văn nghệ</h3><ul><li>Dẫn chương trình, sinh hoạt nhóm, tập văn nghệ cùng khóa sinh.</li></ul></div><div class="tripc"><h3>Ban điều phối</h3><ul><li>Trưởng xe, trưởng nhóm, giữ giờ giấc và an toàn cho đoàn.</li></ul></div><div class="tripc"><h3>Ban y tế</h3><ul><li>Túi thuốc, sơ cứu cơ bản, để ý sức khỏe khóa sinh.</li></ul></div></div>
+</div></section>
+
+<section class="band brownband"><div class="in two">
+  <div><h2>Bạn nhận được gì</h2><p>Mỗi lần phụng sự là một lần học cách sống vì người khác.</p></div>
+  <ol class="rules"><li>Được tham gia khóa tu, nghe pháp cùng đại chúng.</li><li>Rèn kỹ năng tổ chức, làm việc nhóm, giao tiếp.</li><li>Có thêm những người bạn đồng tu, cùng chí hướng.</li><li>Niềm vui và phước lành từ việc phụng sự Tam Bảo.</li></ol>
+</div></section>
+
+<section class="band"><div class="in two">
+  <div><h2>Trở thành tình nguyện viên</h2><p>Chỉ ba bước đơn giản.</p></div>
+  <ol class="rules"><li>Điền form đăng ký, chọn ban và chương trình bạn muốn tham gia.</li><li>Ban tổ chức liên hệ, thêm bạn vào nhóm tình nguyện viên.</li><li>Tham gia buổi họp trước mỗi chương trình để nhận phần việc.</li></ol>
+</div></section>
+
+<section class="band reg"><div class="in">
+  <div><h2>Đăng ký làm tình nguyện viên</h2><p>Có thắc mắc? Nhắn Fanpage để được giải đáp.</p></div>
+  <div class="row"><a class="btn big" href="https://www.facebook.com/profile.php?id=61566966000839" target="_blank" rel="noopener">Đăng ký ngay</a><a class="btn alt" href="https://www.facebook.com/profile.php?id=61566966000839" target="_blank" rel="noopener">Nhắn tin Fanpage</a></div>
+</div></section>
+</main>
 
 <footer class="band"><div class="in">
   <div class="flogo"><img src="logo.jpg" alt="" width="56" height="56"><div><b>Phụng Sự Viện Thiện Tâm</b><br>Khóa tu, hành hương và phụng sự các chùa<br>Cầu Giấy, Hà Nội</div></div>
@@ -596,7 +627,7 @@ body{padding-bottom:72px}
   <div>Nam mô Bổn Sư Thích Ca Mâu Ni Phật</div>
 </div></footer>
 
-<nav class="tabbar" aria-label="Menu chính"><a href="#trang-chu" data-nav="trang-chu"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 11 12 4l8 7v9h-5v-6H9v6H4z"/></svg><span>Trang chủ</span></a><a href="#khoa-tu" data-nav="khoa-tu"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20c-4-3-6-6-6-9 2 1 4 3 6 9zm0 0c4-3 6-6 6-9-2 1-4 3-6 9zm0-1c-2-4-2-9 0-14 2 5 2 10 0 14z"/></svg><span>Khóa tu</span></a><a href="#hanh-huong" data-nav="hanh-huong"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 11h18L12 4zM6 11v8M18 11v8M9 19v-5h6v5M3 19h18"/></svg><span>Hành hương</span></a><a href="#phung-su" data-nav="phung-su"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20s-7-4.5-7-10a4 4 0 0 1 7-2.5A4 4 0 0 1 19 10c0 5.5-7 10-7 10z"/></svg><span>Phụng sự</span></a></nav>
+<nav class="tabbar" aria-label="Menu chính"><a href="#trang-chu" data-nav="trang-chu"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 11 12 4l8 7v9h-5v-6H9v6H4z"/></svg><span>Trang chủ</span></a><a href="#khoa-tu" data-nav="khoa-tu"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20c-4-3-6-6-6-9 2 1 4 3 6 9zm0 0c4-3 6-6 6-9-2 1-4 3-6 9zm0-1c-2-4-2-9 0-14 2 5 2 10 0 14z"/></svg><span>Khóa tu</span></a><a href="#hanh-huong" data-nav="hanh-huong"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 11h18L12 4zM6 11v8M18 11v8M9 19v-5h6v5M3 19h18"/></svg><span>Hành hương</span></a><a href="#phung-su" data-nav="phung-su"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20s-7-4.5-7-10a4 4 0 0 1 7-2.5A4 4 0 0 1 19 10c0 5.5-7 10-7 10z"/></svg><span>Phụng sự</span></a><a href="#tinh-nguyen-vien" data-nav="tinh-nguyen-vien"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="9" cy="7" r="3"/><circle cx="17" cy="8" r="2.5"/><path d="M3 20c0-3.5 2.7-6 6-6s6 2.5 6 6M14 14.5c.9-.3 1.9-.5 3-.5 2.5 0 4 1.8 4 4.5"/></svg><span>TNV</span></a></nav>
 <script>
 {
 const views=[...document.querySelectorAll('main[data-v]')];
